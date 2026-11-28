@@ -33,6 +33,17 @@
    ],
    "synopsis": "The Mahila Mandal rushes to his apartment to clean up, set the living room, and prepare refreshments, while Popatlal quickly runs out to Abdul's shop for tea milk.",
    "title": "Bagha Par क्यों भड़का Jethalal!"
+  },
+  "4880": {
+   "added": "2026-11-28",
+   "aired": "2026-11-28",
+   "cast": [
+    "Iyer",
+    "Popatlal",
+    "Abdul"
+   ],
+   "synopsis": "The Mahila Mandal rushes to his apartment to clean up, set the living room, and prepare refreshments, while Popatlal quickly runs out to Abdul's shop for tea milk.",
+   "title": "Popatlal Ke Bill Par Iyer ने उठाए सवाल!"
   }
  },
  "links": {
@@ -119,6 +130,14 @@
     "id": "PF5ErkjNvFM",
     "kind": "full",
     "label": "Sony SAB",
+    "minutes": 22
+   },
+   {
+    "added": "2026-11-28",
+    "check": 1,
+    "id": "waeYoogRvjc",
+    "kind": "full",
+    "label": "Official channel",
     "minutes": 22
    }
   ],
@@ -417,6 +436,22 @@
     "minutes": 10
    }
   ],
+  "4880": [
+   {
+    "added": "2026-11-28",
+    "id": "TlTi3eKbx6k",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 11
+   },
+   {
+    "added": "2026-11-28",
+    "id": "xrAHFZEKKZU",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 11
+   }
+  ],
   "601": [
    {
     "added": "2026-11-26",
@@ -559,6 +594,6 @@
    }
   ]
  },
- "updated": "2026-11-28T13:27Z",
+ "updated": "2026-11-28T16:12Z",
  "v": 1
 }
