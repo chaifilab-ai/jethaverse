@@ -178,6 +178,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-11-29",
+    "id": "_G5HQisZYmM",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 19
    }
   ],
   "4864": [
@@ -642,6 +649,6 @@
    }
   ]
  },
- "updated": "2026-11-29T01:43Z",
+ "updated": "2026-11-29T13:29Z",
  "v": 1
 }
