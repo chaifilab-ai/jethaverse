@@ -1,7 +1,7 @@
 {
  "checked": {
-  "day": "2026-11-28",
-  "links": 885
+  "day": "2026-11-29",
+  "links": 891
  },
  "log": [
   {
@@ -279,6 +279,14 @@
   {
    "d": "2026-11-28",
    "t": "Episode 618: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Episode 619: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Episode 620: full-length link from Official channel added"
   }
  ],
  "need": {},

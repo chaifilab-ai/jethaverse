@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "dead": [],
  "episodes": {
   "4877": {
@@ -620,8 +620,28 @@
     "label": "Official channel",
     "minutes": 21
    }
+  ],
+  "619": [
+   {
+    "added": "2026-11-29",
+    "check": 1,
+    "id": "BCqLsNvqEgo",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 19
+   }
+  ],
+  "620": [
+   {
+    "added": "2026-11-29",
+    "check": 1,
+    "id": "xt24n8BZKVs",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
   ]
  },
- "updated": "2026-11-28T22:08Z",
+ "updated": "2026-11-29T01:43Z",
  "v": 1
 }
