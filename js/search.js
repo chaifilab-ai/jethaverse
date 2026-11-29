@@ -118,6 +118,11 @@
     data.episodes.forEach(function (ep) {
       ep.events = ep.events || []; ep.summary = ep.summary || ""; ep.arcs = ep.arcs || [];
       ep.maybe = ep.maybe || []; ep.cast = ep.cast || [];
+      // Jethalal is the lead of the show, so he is in every episode, even where the text and captions never say his name.
+      if (data.characters.Jethalal) {
+        if (ep.cast.indexOf("Jethalal") < 0) ep.cast.unshift("Jethalal");
+        ep.maybe = ep.maybe.filter(function (c) { return c !== "Jethalal"; });
+      }
     });
     var arcsById = {};
     data.arcs.forEach(function (a) { arcsById[a.id] = a; });

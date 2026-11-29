@@ -2,6 +2,12 @@
 
 All notable changes to Gokuldham Guide. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.13.1] — 2026-11-29
+
+### Fixed
+
+- **Jethalal is now in every episode.** He showed only 3,257 of the 4,872 episodes, because he was marked only where an episode's text or captions named him. He is the lead of the show, so `createIndex` in `js/search.js` now puts him in every episode, new ones included. Picking Jethalal on the Characters page lists all episodes; picking him with another character gives all of that character's episodes.
+
 ## [3.13.0] — 2026-11-29
 
 ### Changed

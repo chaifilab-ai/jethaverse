@@ -157,7 +157,9 @@ test("windows: the 12 characters on the building exist in the data and have at l
 test("search over the whole catalogue: Jethalal AND Goli finds the known stories, first the old Episode 38", () => {
   const r = S.search(IALL, "Jethalal Goli");
   assert.equal(r.mode, "all");
-  assert.ok(r.items.length >= 28 && r.items.length <= 60, `${r.items.length} results`);
+  // Jethalal is in every episode, so "Jethalal + Goli" is simply every episode with Goli
+  assert.equal(r.items.length, S.countWith(IALL, {}, "Goli"));
+  assert.ok(r.items.length >= 28 && r.items.length <= 150, `${r.items.length} results`);
   [38, 65, 233, 882].forEach((n) => assert.ok(ns(r).includes(n), `includes ${n}`));
   assert.equal(ns(r)[0], 38);
   r.items.forEach((i) => assert.ok(has(i.ep, "Jethalal") && has(i.ep, "Goli")));
@@ -253,4 +255,13 @@ test("the search box's own examples work: Jethalal, Goli, London, Chai", () => {
   assert.ok(london.items.length >= 10);
   london.items.slice(0, 4).forEach((i) => assert.match(text(i.ep), /\blondon/));
   ["Jethalal", "Goli"].forEach((c) => assert.deepEqual(S.search(all, c).parsed.characters, [c]));
+});
+
+test("Jethalal, the lead of the show, is in every episode, even where the text never names him", () => {
+  const all = S.createIndex(require("../data/episodes.js"));
+  const eps = require("../data/episodes.js").episodes;
+  assert.ok(eps.length > 4000);
+  eps.forEach((e) => assert.ok(e.cast.includes("Jethalal") && !e.maybe.includes("Jethalal"), `episode ${e.n}`));
+  assert.equal(S.countWith(all, {}, "Jethalal"), eps.length);
+  assert.equal(eps.find((e) => e.n === 63).cast[0], "Jethalal");  // SonyLIV's text for 63 never says "Jethalal"
 });
