@@ -2,6 +2,15 @@
 
 All notable changes to Gokuldham Guide. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.13.0] — 2026-11-29
+
+### Changed
+
+- **Opening an episode's video now marks it watched.** Tapping the picture on a card, the picture or the Watch button in the episode sheet, or one of the "Other places to watch" links marks that episode watched and remembers it as where you left off. Before, only the manual "Mark watched" button did.
+- **Undo for a stray tap.** When you come back to the app a message says "Episode N marked as watched. Undo" for 7 seconds; Undo puts the lists and your place back as they were.
+- Not marked: an episode that only has the 10-minute highlights video (that is not the full episode), one already watched (only your place is updated), and SonyLIV links.
+- The Mark watched button still works both ways, to mark or unmark by hand.
+
 ## [3.12.0] — 2026-11-27
 
 Share an episode, pick up where you left off, and back up your lists.

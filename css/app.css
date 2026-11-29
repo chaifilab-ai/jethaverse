@@ -326,6 +326,7 @@ body.night {
 .surprise b { font-family: var(--font-display); font-weight: 800; font-size: 84px; line-height: 1.1; font-variant-numeric: tabular-nums; background: var(--c-green); padding: 0 24px; border-radius: 16px; outline: 4px solid #fff; outline-offset: -8px; }
 .surprise p { margin: 0; font-weight: var(--w-semi); }
 .toast { position: fixed; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: var(--z-toast); background: var(--c-asphalt); color: #fff; padding: 10px 16px; border-radius: 18px; font-size: var(--t-sm); line-height: 1.35; text-align: center; box-shadow: var(--sh-soft); width: max-content; max-width: min(calc(100vw - 32px), 340px); animation: toast-in .22s var(--ease-spring); }
+.toast-act { margin-left: 10px; min-height: 32px; padding: 0 6px; border: 0; background: none; color: var(--c-yellow); font: inherit; font-weight: var(--w-semi); text-decoration: underline; }
 @keyframes toast-in { from { transform: translateX(-50%) scale(.85); opacity: 0; } }
 
 /* ---------- the bottom bar (phones): Characters, Episodes, My list ---------- */

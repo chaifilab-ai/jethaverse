@@ -127,9 +127,9 @@
   function playAttrs(url) {
     var m = /[?&]v=([\w-]{11})/.exec(url || "");
     if (YT_APP && m) {
-      return 'href="intent://www.youtube.com/watch?v=' + m[1] + "#Intent;scheme=https;package=com.google.android.youtube;S.browser_fallback_url=" + encodeURIComponent(url) + ';end"';
+      return 'data-yt href="intent://www.youtube.com/watch?v=' + m[1] + "#Intent;scheme=https;package=com.google.android.youtube;S.browser_fallback_url=" + encodeURIComponent(url) + ';end"';
     }
-    return 'href="' + esc(url) + '" target="_blank" rel="noopener"';
+    return 'data-yt href="' + esc(url) + '" target="_blank" rel="noopener"';
   }
   function stickerSrc(p) { return 'assets/stickers/' + p + '.webp'; }
   function sticker(p, w, cls) { return '<img' + (cls ? ' class="' + cls + '"' : "") + ' src="' + stickerSrc(p) + '" alt="" width="' + w + '" height="' + w + '">'; }
@@ -181,13 +181,18 @@
     }
   }
   var toastTimer;
-  function toast(msg, ms) {
+  function toast(msg, ms, act) {
     var old = document.querySelector(".toast"); if (old) old.remove();
     var t = document.createElement("div"); var home = !wide.matches && document.querySelector('.app[data-view="home"]'), bar = home && document.querySelector(".search");
     t.className = "toast" + (bar ? " top" : ""); t.setAttribute("role", "status");
     // on the Characters page the message sits just under the search box, clear of the windows and the Show button
     if (bar) t.style.top = Math.round(bar.getBoundingClientRect().bottom + 6) + "px";
     t.textContent = msg;
+    if (act) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "toast-act"; b.textContent = act.label;
+      b.addEventListener("click", function () { t.remove(); act.fn(); });
+      t.appendChild(b);
+    }
     document.body.appendChild(t); clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.remove(); }, ms || 2600);
   }
   // a video picture that does not load (offline, or a host that blocks outside images) just disappears; the number stays
@@ -644,6 +649,42 @@
         toast("Restored: " + fmt(watched.size - w0) + " watched and " + fmt(saved.size - s0) + " saved added.", 3600);
       });
     }
+    // Opening an episode's video counts as watching it (not a highlights-only one: that is not the full episode).
+    // The change shows once you are back (or at once if the video opened in another tab), with an Undo for a stray tap.
+    var pendingMark = null;
+    function videoOpened(n) {
+      var e = byN.get(n); if (!e || e.hl) return;
+      var prevLast = store(KEY.last, null);
+      if (watched.has(n)) { save(KEY.last, n); return; }  // already watched: only remember the place
+      watched.add(n); save(KEY.watched, Array.from(watched)); save(KEY.last, n);
+      pendingMark = { n: n, prevLast: prevLast, shown: false, at: Date.now() };
+      setTimeout(showMarked, 600);
+    }
+    function showMarked() {
+      var p = pendingMark; if (!p) return;
+      var e = byN.get(p.n), y;
+      if (sheet && !sheet.hidden && state.open === p.n && e) { y = sheet.scrollTop; sheet.innerHTML = sheetHTML(e); sheet.scrollTop = y; }
+      refreshAfterMark();
+      if (!p.shown && document.visibilityState === "visible") {
+        p.shown = true;
+        toast("Episode " + p.n + " marked as watched.", 7000, { label: "Undo", fn: function () { undoMarked(p); } });
+      }
+    }
+    function undoMarked(p) {
+      watched.delete(p.n); save(KEY.watched, Array.from(watched));
+      if (store(KEY.last, null) === p.n) save(KEY.last, p.prevLast);
+      var e = byN.get(p.n);
+      if (sheet && !sheet.hidden && state.open === p.n && e) { var y = sheet.scrollTop; sheet.innerHTML = sheetHTML(e); sheet.scrollTop = y; }
+      refreshAfterMark(); pendingMark = null;
+    }
+    document.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a[data-yt]"); if (!a) return;
+      var c = a.closest(".ecard"), n = c ? +c.dataset.n : state.open;
+      if (n) videoOpened(n);
+    }, true);
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible" && pendingMark && !pendingMark.shown && Date.now() - pendingMark.at < 3600000) showMarked();
+    });
     function refreshAfterMark() { var y = getY(); compute(); syncHeader(); renderResults(false); setY(y); }
 
     /* ---------- the episode sheet ---------- */
