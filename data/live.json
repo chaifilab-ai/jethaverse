@@ -44,6 +44,16 @@
    ],
    "synopsis": "The Mahila Mandal rushes to his apartment to clean up, set the living room, and prepare refreshments, while Popatlal quickly runs out to Abdul's shop for tea milk.",
    "title": "Popatlal Ke Bill Par Iyer ने उठाए सवाल!"
+  },
+  "4881": {
+   "added": "2026-11-30",
+   "aired": "2026-11-30",
+   "cast": [
+    "Jethalal",
+    "Popatlal"
+   ],
+   "synopsis": "Jethalal ne toh ek din mein Popatlal ka ghar naye electronics se saja diya, par phir aakhiri waqt par ladki waalon ne aane se mana kyun kar diya? Dekhiye poora episode aur batayein aapke hisaab se kya hua hoga!",
+   "title": "Popatlal Ko Kyu Reject Kar Diya Ladki Waalo Ne!"
   }
  },
  "links": {
@@ -162,6 +172,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 21
+   },
+   {
+    "added": "2026-11-30",
+    "id": "YwwKpPm7mTg",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4863": [
@@ -459,6 +476,22 @@
     "minutes": 11
    }
   ],
+  "4881": [
+   {
+    "added": "2026-11-30",
+    "id": "cPTyoyeuqTU",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-11-30",
+    "id": "UT3GI1MYHaE",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
   "601": [
    {
     "added": "2026-11-26",
@@ -695,6 +728,6 @@
    }
   ]
  },
- "updated": "2026-11-30T01:50Z",
+ "updated": "2026-11-30T16:27Z",
  "v": 1
 }
