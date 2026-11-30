@@ -736,8 +736,27 @@
     "label": "Official channel",
     "minutes": 22
    }
+  ],
+  "627": [
+   {
+    "added": "2026-11-30",
+    "id": "CnDXbQleqqU",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
+   }
+  ],
+  "628": [
+   {
+    "added": "2026-11-30",
+    "check": 1,
+    "id": "xVz5JDuSJtk",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
+   }
   ]
  },
- "updated": "2026-11-30T19:32Z",
+ "updated": "2026-11-30T22:29Z",
  "v": 1
 }
