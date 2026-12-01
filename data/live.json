@@ -54,6 +54,16 @@
    ],
    "synopsis": "Jethalal ne toh ek din mein Popatlal ka ghar naye electronics se saja diya, par phir aakhiri waqt par ladki waalon ne aane se mana kyun kar diya? Dekhiye poora episode aur batayein aapke hisaab se kya hua hoga!",
    "title": "Popatlal Ko Kyu Reject Kar Diya Ladki Waalo Ne!"
+  },
+  "4882": {
+   "added": "2026-12-01",
+   "aired": "2026-12-01",
+   "cast": [
+    "Popatlal",
+    "Abdul"
+   ],
+   "synopsis": "Abdul informs Popatlal that the bride, her parents, and the matchmaker (Shubh Mangal Ji) have arrived at Gokuldham Society. Popatlal welcomes them along with the society members, whom he introduces as his sisters.",
+   "title": "Popatlal ने होने वाली Wife को दिया Surprise!"
   }
  },
  "links": {
@@ -499,6 +509,22 @@
     "minutes": 10
    }
   ],
+  "4882": [
+   {
+    "added": "2026-12-01",
+    "id": "rwDW77nvgt4",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-01",
+    "id": "wJe61bTNQ8g",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
   "601": [
    {
     "added": "2026-11-26",
@@ -784,6 +810,6 @@
    }
   ]
  },
- "updated": "2026-12-01T14:34Z",
+ "updated": "2026-12-01T17:11Z",
  "v": 1
 }
