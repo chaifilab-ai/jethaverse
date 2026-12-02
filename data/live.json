@@ -235,6 +235,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 8
+   },
+   {
+    "added": "2026-12-02",
+    "id": "o4-GC_I-D2g",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4865": [
@@ -251,6 +258,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-02",
+    "id": "obt-GByhcQA",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 19
    }
   ],
   "4866": [
@@ -858,6 +872,6 @@
    }
   ]
  },
- "updated": "2026-12-02T02:45Z",
+ "updated": "2026-12-02T14:44Z",
  "v": 1
 }
