@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "dead": [],
  "episodes": {
   "4877": {
@@ -934,8 +934,18 @@
     "label": "Official channel",
     "minutes": 21
    }
+  ],
+  "640": [
+   {
+    "added": "2026-12-03",
+    "check": 1,
+    "id": "Hx0j4OLjIIc",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
   ]
  },
- "updated": "2026-12-02T23:11Z",
+ "updated": "2026-12-03T02:57Z",
  "v": 1
 }
