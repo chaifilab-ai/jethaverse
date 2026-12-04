@@ -1080,8 +1080,27 @@
     "label": "Official channel",
     "minutes": 21
    }
+  ],
+  "647": [
+   {
+    "added": "2026-12-04",
+    "id": "K9pL3n5Dzk4",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
+  ],
+  "648": [
+   {
+    "added": "2026-12-04",
+    "check": 1,
+    "id": "4wJfbJOgRl4",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
+   }
   ]
  },
- "updated": "2026-12-04T19:34Z",
+ "updated": "2026-12-04T22:15Z",
  "v": 1
 }
