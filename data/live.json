@@ -84,6 +84,16 @@
    ],
    "synopsis": "Heartbroken that the prospective bride and her family walked out on him, Popatlal refuses to replace his house wiring. He declares that he will live in the dark until he finally gets married, while the Gokuldham members try to convince him to reach out to the bride's family and explain the truth.",
    "title": "Popatlal Ne Kyu Khaai Shaadi Nahi Karne Ki Kasam!"
+  },
+  "4885": {
+   "added": "2026-12-04",
+   "aired": "2026-12-04",
+   "cast": [
+    "Jethalal",
+    "Popatlal"
+   ],
+   "synopsis": "The matchmaker, Shubh Mangal, calls Tripti's mother, Shobha, to clear up the confusion about the power outage at Popatlal's house. He explains it was a wiring fault rather than deception, and that Popatlal is getting the entire house rewired.",
+   "title": "Kya Popatlal Mangega Jethalal Se Maafi!"
   }
  },
  "links": {
@@ -315,6 +325,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 20
+   },
+   {
+    "added": "2026-12-04",
+    "id": "CdnreOaZOo8",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4867": [
@@ -331,6 +348,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 11
+   },
+   {
+    "added": "2026-12-04",
+    "id": "13gXGT9nlmY",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 18
    }
   ],
   "4868": [
@@ -603,6 +627,22 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 11
+   }
+  ],
+  "4885": [
+   {
+    "added": "2026-12-04",
+    "id": "UcPzQQjxE3A",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 11
+   },
+   {
+    "added": "2026-12-04",
+    "id": "1wN4YiyLCic",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
    }
   ],
   "601": [
@@ -1033,6 +1073,6 @@
    }
   ]
  },
- "updated": "2026-12-04T02:46Z",
+ "updated": "2026-12-04T16:27Z",
  "v": 1
 }
