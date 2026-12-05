@@ -1,7 +1,7 @@
 {
  "checked": {
-  "day": "2026-12-04",
-  "links": 907
+  "day": "2026-12-05",
+  "links": 866
  },
  "log": [
   {
@@ -475,6 +475,14 @@
   {
    "d": "2026-12-04",
    "t": "Episode 648: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Episode 649: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Episode 650: full-length link from Official channel added"
   }
  ],
  "need": {},
