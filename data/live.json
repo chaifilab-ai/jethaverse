@@ -94,6 +94,17 @@
    ],
    "synopsis": "The matchmaker, Shubh Mangal, calls Tripti's mother, Shobha, to clear up the confusion about the power outage at Popatlal's house. He explains it was a wiring fault rather than deception, and that Popatlal is getting the entire house rewired.",
    "title": "Kya Popatlal Mangega Jethalal Se Maafi!"
+  },
+  "4886": {
+   "added": "2026-12-05",
+   "aired": "2026-12-05",
+   "cast": [
+    "Tapu",
+    "Popatlal",
+    "Tapu Sena"
+   ],
+   "synopsis": "Tapu Sena talks excitedly about Popatlal's potential destination wedding and their dance performances. However, remembering how things often go wrong for Popatlal at the last minute, they decide to flip a coin to predict how the evening will go.",
+   "title": "लड़की वालों Ke Samne कैसे बचेगी Popatlal की इज्जत!"
   }
  },
  "links": {
@@ -355,6 +366,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 18
+   },
+   {
+    "added": "2026-12-05",
+    "id": "XzMEL7M_9Ow",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
    }
   ],
   "4868": [
@@ -647,6 +665,22 @@
    {
     "added": "2026-12-04",
     "id": "1wN4YiyLCic",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4886": [
+   {
+    "added": "2026-12-05",
+    "id": "s4ABfwaIyzM",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 11
+   },
+   {
+    "added": "2026-12-05",
+    "id": "CGnueZ1eiug",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -1127,6 +1161,6 @@
    }
   ]
  },
- "updated": "2026-12-05T13:32Z",
+ "updated": "2026-12-05T16:10Z",
  "v": 1
 }
