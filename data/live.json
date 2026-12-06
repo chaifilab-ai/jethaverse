@@ -412,6 +412,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 11
+   },
+   {
+    "added": "2026-12-06",
+    "id": "ZdYwIziKgII",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 22
    }
   ],
   "4870": [
@@ -681,6 +688,13 @@
    {
     "added": "2026-12-05",
     "id": "CGnueZ1eiug",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-06",
+    "id": "fWJwKweBQYU",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -1207,6 +1221,6 @@
    }
   ]
  },
- "updated": "2026-12-06T01:42Z",
+ "updated": "2026-12-06T13:27Z",
  "v": 1
 }
