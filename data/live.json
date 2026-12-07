@@ -105,6 +105,16 @@
    ],
    "synopsis": "Tapu Sena talks excitedly about Popatlal's potential destination wedding and their dance performances. However, remembering how things often go wrong for Popatlal at the last minute, they decide to flip a coin to predict how the evening will go.",
    "title": "लड़की वालों Ke Samne कैसे बचेगी Popatlal की इज्जत!"
+  },
+  "4887": {
+   "added": "2026-12-07",
+   "aired": "2026-12-07",
+   "cast": [
+    "Sodhi",
+    "Popatlal"
+   ],
+   "synopsis": "Downstairs in the compound, the rest of the Gokuldham members anxiously wait for updates. Once they get a voice message confirming that the AC is working and the bride's family is happy, Sodhi rushes off to bring a dhol so they're ready to celebrate as soon as the marriage is finalized.",
+   "title": "क्या हो जाएगी Popatlal की शादी पक्की!"
   }
  },
  "links": {
@@ -396,6 +406,14 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 20
+   },
+   {
+    "added": "2026-12-07",
+    "check": 1,
+    "id": "o0qhtyJJSKQ",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4869": [
@@ -698,6 +716,22 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   }
+  ],
+  "4887": [
+   {
+    "added": "2026-12-07",
+    "id": "XKsUBdOdNp4",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-07",
+    "id": "M_i6jhaioCI",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 0
    }
   ],
   "601": [
@@ -1270,6 +1304,6 @@
    }
   ]
  },
- "updated": "2026-12-07T01:47Z",
+ "updated": "2026-12-07T16:30Z",
  "v": 1
 }
