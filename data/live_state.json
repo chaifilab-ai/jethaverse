@@ -1,7 +1,7 @@
 {
  "checked": {
-  "day": "2026-12-06",
-  "links": 859
+  "day": "2026-12-07",
+  "links": 883
  },
  "log": [
   {
@@ -539,11 +539,25 @@
   {
    "d": "2026-12-06",
    "t": "Episode 658: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Episode 659: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Episode 660: full-length link from Official channel added"
   }
  ],
  "need": {},
  "seen": {
   "P-RnJ-kvpJY": "2026-12-01"
  },
- "strikes": {}
+ "strikes": {
+  "CGnueZ1eiug": {
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "n": 1
+  }
+ }
 }
