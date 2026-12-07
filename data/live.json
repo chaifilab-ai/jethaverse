@@ -1312,8 +1312,27 @@
     "label": "Official channel",
     "minutes": 19
    }
+  ],
+  "662": [
+   {
+    "added": "2026-12-07",
+    "check": 1,
+    "id": "LUt-izEx0oI",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 18
+   }
+  ],
+  "663": [
+   {
+    "added": "2026-12-07",
+    "id": "qQjCVb8pFHs",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 19
+   }
   ]
  },
- "updated": "2026-12-07T19:53Z",
+ "updated": "2026-12-07T22:26Z",
  "v": 1
 }
