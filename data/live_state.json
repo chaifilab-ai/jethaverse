@@ -1,7 +1,7 @@
 {
  "checked": {
-  "day": "2026-12-07",
-  "links": 883
+  "day": "2026-12-08",
+  "links": 862
  },
  "log": [
   {
@@ -571,17 +571,29 @@
   {
    "d": "2026-12-07",
    "t": "Episode 663: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Episode 664: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Episode 665: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Episode 4886: link CGnueZ1eiug is gone from YouTube and was removed"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Episode 4886: no other full-length upload found yet; it shows its remaining links or SonyLIV"
   }
  ],
- "need": {},
+ "need": {
+  "4886": "2026-12-08"
+ },
  "seen": {
   "P-RnJ-kvpJY": "2026-12-01"
  },
- "strikes": {
-  "CGnueZ1eiug": {
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "n": 1
-  }
- }
+ "strikes": {}
 }
