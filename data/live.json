@@ -117,6 +117,17 @@
    ],
    "synopsis": "Downstairs in the compound, the rest of the Gokuldham members anxiously wait for updates. Once they get a voice message confirming that the AC is working and the bride's family is happy, Sodhi rushes off to bring a dhol so they're ready to celebrate as soon as the marriage is finalized.",
    "title": "क्या हो जाएगी Popatlal की शादी पक्की!"
+  },
+  "4888": {
+   "added": "2026-12-08",
+   "aired": "2026-12-08",
+   "cast": [
+    "Champaklal",
+    "Dr. Hathi",
+    "Popatlal"
+   ],
+   "synopsis": "Concerned about Popatlal's bizarre behavior, Champaklal asks Dr. Hathi to check him up. Dr. Hathi confirms Popatlal is completely fine, leaving everyone demanding to know why he rejected Trupti and why he's so happy about it.",
+   "title": "Popatlal Ne Kyu Reject Kar Diya Ladki Walo Ko!"
   }
  },
  "links": {
@@ -439,6 +450,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 22
+   },
+   {
+    "added": "2026-12-08",
+    "id": "PfJmPMGfgO8",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4870": [
@@ -741,6 +759,22 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 0
+   }
+  ],
+  "4888": [
+   {
+    "added": "2026-12-08",
+    "id": "h0eku6O1ml4",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-08",
+    "id": "aCUmw3r2c-s",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
    }
   ],
   "601": [
@@ -1360,6 +1394,6 @@
    }
   ]
  },
- "updated": "2026-12-08T13:44Z",
+ "updated": "2026-12-08T16:31Z",
  "v": 1
 }
