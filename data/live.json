@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "dead": [
   "CGnueZ1eiug"
  ],
@@ -1420,8 +1420,28 @@
     "label": "Official channel",
     "minutes": 20
    }
+  ],
+  "669": [
+   {
+    "added": "2026-12-09",
+    "check": 1,
+    "id": "u8q5lHXe8NQ",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 23
+   }
+  ],
+  "670": [
+   {
+    "added": "2026-12-09",
+    "check": 1,
+    "id": "fLRQ56MslQk",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 19
+   }
   ]
  },
- "updated": "2026-12-08T22:21Z",
+ "updated": "2026-12-09T01:47Z",
  "v": 1
 }
