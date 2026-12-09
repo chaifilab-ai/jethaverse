@@ -128,6 +128,16 @@
    ],
    "synopsis": "Concerned about Popatlal's bizarre behavior, Champaklal asks Dr. Hathi to check him up. Dr. Hathi confirms Popatlal is completely fine, leaving everyone demanding to know why he rejected Trupti and why he's so happy about it.",
    "title": "Popatlal Ne Kyu Reject Kar Diya Ladki Walo Ko!"
+  },
+  "4889": {
+   "added": "2026-12-09",
+   "aired": "2026-12-09",
+   "cast": [
+    "Jethalal",
+    "Popatlal"
+   ],
+   "synopsis": "Popatlal tells everyone that she didn't want a husband—she wanted a manager to fund her lifestyle. He realizes that marriage is about love and partnership, not conditions, and that being with her would have made him feel even more alone. The society members applaud his decision, and Popatlal feels relieved that he avoided the wrong match.",
+   "title": "Popatlal के फैसले से Jethalal Ko क्यों आया गुस्सा?"
   }
  },
  "links": {
@@ -480,6 +490,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 21
+   },
+   {
+    "added": "2026-12-09",
+    "id": "0oo-o-XE-VQ",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4871": [
@@ -779,6 +796,22 @@
    {
     "added": "2026-12-08",
     "id": "aCUmw3r2c-s",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4889": [
+   {
+    "added": "2026-12-09",
+    "id": "ORXupnVTUCU",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 11
+   },
+   {
+    "added": "2026-12-09",
+    "id": "f0AXda9dwPw",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -1449,6 +1482,6 @@
    }
   ]
  },
- "updated": "2026-12-09T14:14Z",
+ "updated": "2026-12-09T17:00Z",
  "v": 1
 }
