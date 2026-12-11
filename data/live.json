@@ -145,6 +145,15 @@
    "cast": [],
    "synopsis": "Rupa asks one of her social media followers, Teekhalal, to stop Ratan on his way to work and make him drink tea so he doesn't start his day with bad luck. Ratan is initially annoyed, but after having the tea, he appreciates Rupa's followers for helping out.",
    "title": "Mahila Mandal की Party में किसने जमाया रंग!"
+  },
+  "4891": {
+   "added": "2026-12-11",
+   "aired": "2026-12-11",
+   "cast": [
+    "Iyer"
+   ],
+   "synopsis": "Gokuldham Society gathers at Rupa and Ratan's decorated home to find out what the \"100K\" surprise is. Rupa's kids announce that she has reached 100,000 followers on social media.",
+   "title": "खुशखबरी सुनकर Iyer Ko Laga Jhatka!"
   }
  },
  "links": {
@@ -557,6 +566,14 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 20
+   },
+   {
+    "added": "2026-12-11",
+    "check": 1,
+    "id": "wvWNeGYZBHY",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4873": [
@@ -573,6 +590,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-11",
+    "id": "5Q0DMLLkmH8",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 16
    }
   ],
   "4874": [
@@ -849,6 +873,22 @@
    {
     "added": "2026-12-10",
     "id": "s0g5qpknlm0",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4891": [
+   {
+    "added": "2026-12-11",
+    "id": "oQQ1gd_4QFI",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-11",
+    "id": "xT_8s7q2CGE",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -1613,6 +1653,6 @@
    }
   ]
  },
- "updated": "2026-12-11T02:09Z",
+ "updated": "2026-12-11T16:55Z",
  "v": 1
 }
