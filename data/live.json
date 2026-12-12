@@ -1733,8 +1733,17 @@
     "label": "Official channel",
     "minutes": 20
    }
+  ],
+  "686": [
+   {
+    "added": "2026-12-12",
+    "id": "6c4-0XN93OQ",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 19
+   }
   ]
  },
- "updated": "2026-12-12T16:32Z",
+ "updated": "2026-12-12T19:42Z",
  "v": 1
 }
