@@ -154,6 +154,13 @@
    ],
    "synopsis": "Gokuldham Society gathers at Rupa and Ratan's decorated home to find out what the \"100K\" surprise is. Rupa's kids announce that she has reached 100,000 followers on social media.",
    "title": "खुशखबरी सुनकर Iyer Ko Laga Jhatka!"
+  },
+  "4892": {
+   "added": "2026-12-12",
+   "aired": "2026-12-12",
+   "cast": [],
+   "synopsis": "Gokuldham Society gathers at Rupa and Ratan's decorated home to find out what the \"100K\" surprise is. Rupa's kids announce that she has reached 100,000 followers on social media.",
+   "title": "Kya AI Banega Purush Mandali Ke Liye Nayi Musibat?"
   }
  },
  "links": {
@@ -597,6 +604,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 16
+   },
+   {
+    "added": "2026-12-12",
+    "id": "OQwFQ9i2kHg",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4874": [
@@ -896,6 +910,22 @@
    {
     "added": "2026-12-11",
     "id": "xT_8s7q2CGE",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4892": [
+   {
+    "added": "2026-12-12",
+    "id": "82J84woCJy0",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 9
+   },
+   {
+    "added": "2026-12-12",
+    "id": "xzHtCM6ZrEQ",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -1705,6 +1735,6 @@
    }
   ]
  },
- "updated": "2026-12-12T13:48Z",
+ "updated": "2026-12-12T16:32Z",
  "v": 1
 }
