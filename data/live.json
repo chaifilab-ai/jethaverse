@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "dead": [
   "CGnueZ1eiug"
  ],
@@ -1771,8 +1771,18 @@
     "label": "Official channel",
     "minutes": 20
    }
+  ],
+  "690": [
+   {
+    "added": "2026-12-13",
+    "check": 1,
+    "id": "myJ3p_0F-Hs",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
+   }
   ]
  },
- "updated": "2026-12-12T22:34Z",
+ "updated": "2026-12-13T02:11Z",
  "v": 1
 }
