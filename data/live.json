@@ -1788,8 +1788,18 @@
     "label": "Official channel",
     "minutes": 21
    }
+  ],
+  "691": [
+   {
+    "added": "2026-12-13",
+    "check": 1,
+    "id": "EliUJN_t_pQ",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
   ]
  },
- "updated": "2026-12-13T13:52Z",
+ "updated": "2026-12-13T19:41Z",
  "v": 1
 }
