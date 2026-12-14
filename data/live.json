@@ -1864,8 +1864,17 @@
     "label": "Official channel",
     "minutes": 19
    }
+  ],
+  "696": [
+   {
+    "added": "2026-12-14",
+    "id": "_GqCDtnZ2fg",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
   ]
  },
- "updated": "2026-12-14T17:00Z",
+ "updated": "2026-12-14T19:49Z",
  "v": 1
 }
