@@ -1957,8 +1957,36 @@
     "label": "Official channel",
     "minutes": 22
    }
+  ],
+  "702": [
+   {
+    "added": "2026-12-15",
+    "check": 1,
+    "id": "KyO0OazjM0U",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
+   }
+  ],
+  "703": [
+   {
+    "added": "2026-12-15",
+    "id": "DcUuAqRnPoM",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
+   }
+  ],
+  "704": [
+   {
+    "added": "2026-12-15",
+    "id": "SJOlugA2_qg",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
   ]
  },
- "updated": "2026-12-15T19:52Z",
+ "updated": "2026-12-15T22:41Z",
  "v": 1
 }
