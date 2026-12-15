@@ -168,6 +168,13 @@
    "cast": [],
    "synopsis": "Gokuldham Society gathers at Rupa and Ratan's decorated home to find out what the \"100K\" surprise is. Rupa's kids announce that she has reached 100,000 followers on social media.",
    "title": "Roopa Ka Video Message Dekh Kar Kyu Darr Gaya Ratan?"
+  },
+  "4894": {
+   "added": "2026-12-15",
+   "aired": "2026-12-15",
+   "cast": [],
+   "synopsis": "Ratan frantically searches Asha Hospital for his kids, Veer and Bansari, believing they were in an accident. The hospital staff tells him no children were admitted. With no network on his phone and Rupa's number unreachable, he tries to borrow a phone from strangers, who hesitate because they fear phone-hacking scams.",
+   "title": "कौन है Veer Bansari की जान का दुश्मन!"
   }
  },
  "links": {
@@ -671,6 +678,14 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 20
+   },
+   {
+    "added": "2026-12-15",
+    "check": 1,
+    "id": "V7ZqM4vYJ_4",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4876": [
@@ -973,6 +988,22 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   }
+  ],
+  "4894": [
+   {
+    "added": "2026-12-15",
+    "id": "fgH978dowN8",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-15",
+    "id": "NYNc7KTsbrk",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 0
    }
   ],
   "601": [
@@ -1918,6 +1949,6 @@
    }
   ]
  },
- "updated": "2026-12-15T14:11Z",
+ "updated": "2026-12-15T16:58Z",
  "v": 1
 }
