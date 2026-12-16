@@ -8,11 +8,10 @@
    "added": "2026-11-26",
    "aired": "2026-11-25",
    "cast": [
-    "Popatlal",
-    "Abdul"
+    "Popatlal"
    ],
-   "synopsis": "Popatlal rushes to Abdul’s store to buy matches, but gets delayed by another customer who struggles to recall the names of simple grocery items and describes them in riddles.",
-   "title": "क्या Popatlal Time Par लगा पाएगा दिया!"
+   "synopsis": "Guruji predicts a promising phase for Popatlal's marriage and asks him to light a diya. Will this simple remedy help him find a bride?",
+   "title": "Popatlal’s Last Hope For Wedding Bells?"
   },
   "4878": {
    "added": "2026-11-26",
@@ -725,6 +724,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-16",
+    "id": "NoAFOdfoYrI",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 20
    }
   ],
   "4878": [
@@ -1996,6 +2002,6 @@
    }
   ]
  },
- "updated": "2026-12-16T01:35Z",
+ "updated": "2026-12-16T13:25Z",
  "v": 1
 }
