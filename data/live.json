@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "dead": [
   "CGnueZ1eiug"
  ],
@@ -1985,8 +1985,17 @@
     "label": "Official channel",
     "minutes": 20
    }
+  ],
+  "705": [
+   {
+    "added": "2026-12-16",
+    "id": "i1KeY44J5lk",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 19
+   }
   ]
  },
- "updated": "2026-12-15T22:41Z",
+ "updated": "2026-12-16T01:35Z",
  "v": 1
 }
