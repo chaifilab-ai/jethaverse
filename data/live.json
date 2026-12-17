@@ -17,11 +17,10 @@
    "added": "2026-11-26",
    "aired": "2026-11-26",
    "cast": [
-    "Popatlal",
-    "Abdul"
+    "Popatlal"
    ],
-   "synopsis": "The Mahila Mandal rushes to his apartment to clean up, set the living room, and prepare refreshments, while Popatlal quickly runs out to Abdul's shop for tea milk.",
-   "title": "Popatlal par टूटा मुसीबतों का पहाड़!"
+   "synopsis": "Diya’s magic brings good news as a girl likes Popatlal’s profile. Nervous yet excited, he seeks Mahila Mandal’s help before her parents visit.",
+   "title": "Popatlal’s Marriage Rush"
   },
   "4879": {
    "added": "2026-11-27",
@@ -775,6 +774,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 0
+   },
+   {
+    "added": "2026-12-17",
+    "id": "L549TwLAy5I",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 20
    }
   ],
   "4879": [
@@ -2093,6 +2099,6 @@
    }
   ]
  },
- "updated": "2026-12-17T01:27Z",
+ "updated": "2026-12-17T13:24Z",
  "v": 1
 }
