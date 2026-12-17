@@ -193,6 +193,13 @@
    ],
    "synopsis": "Cast: --------- Dilip Joshi as Jethalal Champaklal Gada Disha Vakani as Daya Jethalal Gada Nitish Bhaluni / Raj Anadkat / Bhavya Gandhi as Tipendra Jethalal Gada (Tapu) Amit Bhatt as Champaklal Jayantilal Gada Sachin Shroff / Shailesh Lodha as Taarak Mehta Sunayana Fozdar / Neha Mehta as Anjali Taarak Mehta Tanuj Mahashabde as Krishnan Subramaniam Iyer Munmun Dutta as Babita Krishnan Iyer Mandar Chandwadkar as Aatmaram Tukaram Bhide Sonalika Joshi as Madhvi Aatmaram Bhide Jheel Mehta / Nidhi Bhanushali / Palak Sidhwani / Khushi Mali as Sonalika Aatmaram Bhide (Sonu) Gurucharan Singh / Balwinde",
    "title": "Ratan Ka Phone Ko ठीक करने Mein कामयाब होगा Bagha?"
+  },
+  "4896": {
+   "added": "2026-12-17",
+   "aired": "2026-12-17",
+   "cast": [],
+   "synopsis": "Ratan Singh Binjola's phone turns back on, and he discovers that ₹7.5 lakh has been stolen from his bank account. He fell for an AI-generated video of his wife, Rupa, claiming their kids were in an accident and asking him to pay hospital bills through a link.",
+   "title": "आख़िर किसने खाली किया Ratan Ka Bank Account?"
   }
  },
  "links": {
@@ -758,6 +765,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 20
+   },
+   {
+    "added": "2026-12-17",
+    "id": "SIVOEnkLH7A",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4878": [
@@ -1057,6 +1071,22 @@
    {
     "added": "2026-12-16",
     "id": "IdJruTw0Y_Y",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4896": [
+   {
+    "added": "2026-12-17",
+    "id": "r3FGOzctPbk",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-17",
+    "id": "b02NILI9WA0",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -2099,6 +2129,6 @@
    }
   ]
  },
- "updated": "2026-12-17T13:24Z",
+ "updated": "2026-12-17T15:59Z",
  "v": 1
 }
