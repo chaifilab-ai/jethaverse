@@ -26,13 +26,11 @@
    "added": "2026-11-27",
    "aired": "2026-11-27",
    "cast": [
-    "Jethalal",
     "Popatlal",
-    "Abdul",
-    "Bagha"
+    "Abdul"
    ],
    "synopsis": "The Mahila Mandal rushes to his apartment to clean up, set the living room, and prepare refreshments, while Popatlal quickly runs out to Abdul's shop for tea milk.",
-   "title": "Bagha Par क्यों भड़का Jethalal!"
+   "title": "Will Popatlal Impress The Bride?"
   },
   "4880": {
    "added": "2026-11-28",
@@ -811,6 +809,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-18",
+    "id": "ddek3g6Zqgg",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 20
    }
   ],
   "4880": [
@@ -2177,6 +2182,6 @@
    }
   ]
  },
- "updated": "2026-12-18T01:27Z",
+ "updated": "2026-12-18T13:19Z",
  "v": 1
 }
