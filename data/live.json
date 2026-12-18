@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17",
+ "checked": "2026-12-18",
  "dead": [
   "CGnueZ1eiug"
  ],
@@ -2156,8 +2156,27 @@
     "label": "Official channel",
     "minutes": 19
    }
+  ],
+  "714": [
+   {
+    "added": "2026-12-18",
+    "check": 1,
+    "id": "9kIVrJvKVrY",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
+  ],
+  "715": [
+   {
+    "added": "2026-12-18",
+    "id": "QKWdQupzgXQ",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
   ]
  },
- "updated": "2026-12-17T21:56Z",
+ "updated": "2026-12-18T01:27Z",
  "v": 1
 }
