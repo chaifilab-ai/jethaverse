@@ -206,6 +206,16 @@
    ],
    "synopsis": "Ratan Singh Binjola's phone turns back on, and he's shocked to discover that ₹7.5 lakh has been stolen from his bank account. He fell for a scam using an AI-generated video of his wife, Rupa, which falsely claimed their kids were in an accident and asked him to pay hospital bills through a link. When Jethalal hears what happened to Ratan, he's left shocked.",
    "title": "Ratan Ki Baat Sunkar Jethalal Hua Shock!!"
+  },
+  "4898": {
+   "added": "2026-12-19",
+   "aired": "2026-12-19",
+   "cast": [
+    "Jethalal",
+    "Popatlal"
+   ],
+   "synopsis": "Ratan Singh Binjola's phone turns back on, and he's shocked to discover that ₹7.5 lakh has been stolen from his bank account. He fell for a scam using an AI-generated video of his wife, Rupa, which falsely claimed their kids were in an accident and asked him to pay hospital bills through a link. When Jethalal hears what happened to Ratan, he's left shocked.",
+   "title": "Popatlal Ka Plan Sunkar Jethalal Ke Udd Gaye Hosh?"
   }
  },
  "links": {
@@ -831,6 +841,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 20
+   },
+   {
+    "added": "2026-12-19",
+    "id": "_cktjL5b_KM",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4880": [
@@ -1130,6 +1147,22 @@
    {
     "added": "2026-12-18",
     "id": "CB6pJj7k1YE",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4898": [
+   {
+    "added": "2026-12-19",
+    "id": "YcW9Dv0-17I",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-19",
+    "id": "MpNIB7gvTsA",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -2268,6 +2301,6 @@
    }
   ]
  },
- "updated": "2026-12-19T13:12Z",
+ "updated": "2026-12-19T15:53Z",
  "v": 1
 }
