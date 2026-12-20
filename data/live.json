@@ -49,8 +49,8 @@
     "Jethalal",
     "Popatlal"
    ],
-   "synopsis": "Jethalal ne toh ek din mein Popatlal ka ghar naye electronics se saja diya, par phir aakhiri waqt par ladki waalon ne aane se mana kyun kar diya? Dekhiye poora episode aur batayein aapke hisaab se kya hua hoga!",
-   "title": "Popatlal Ko Kyu Reject Kar Diya Ladki Waalo Ne!"
+   "synopsis": "Hoping to make a lasting impression on the bride's parents, Popatlal upgrades his home with brand-new electronics with Jethalal's help. Will his preparations win their approval?",
+   "title": "Will Popatlal's Grand Preparations Pay Off?"
   },
   "4882": {
    "added": "2026-12-01",
@@ -887,6 +887,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-20",
+    "id": "lb-swBBh1l4",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 21
    }
   ],
   "4882": [
@@ -2348,6 +2355,6 @@
    }
   ]
  },
- "updated": "2026-12-20T01:21Z",
+ "updated": "2026-12-20T13:16Z",
  "v": 1
 }
