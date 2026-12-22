@@ -56,11 +56,10 @@
    "added": "2026-12-01",
    "aired": "2026-12-01",
    "cast": [
-    "Popatlal",
-    "Abdul"
+    "Popatlal"
    ],
-   "synopsis": "Abdul informs Popatlal that the bride, her parents, and the matchmaker (Shubh Mangal Ji) have arrived at Gokuldham Society. Popatlal welcomes them along with the society members, whom he introduces as his sisters.",
-   "title": "Popatlal ने होने वाली Wife को दिया Surprise!"
+   "synopsis": "Popatlal proudly welcomes a prospective bride's parents to see his revamped home, but a sudden power outage threatens to spoil it all.",
+   "title": "Popatlal's Marriage Is On Stake"
   },
   "4883": {
    "added": "2026-12-02",
@@ -927,6 +926,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-22",
+    "id": "46Ff70lF-kY",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 0
    }
   ],
   "4883": [
@@ -2480,6 +2486,6 @@
    }
   ]
  },
- "updated": "2026-12-22T01:31Z",
+ "updated": "2026-12-22T13:28Z",
  "v": 1
 }
