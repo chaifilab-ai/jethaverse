@@ -225,6 +225,17 @@
    ],
    "synopsis": "They rush back to Gokuldham Society to watch the footage at Popatlal's house, but his front door is jammed. Sodhi offers to break it down, until Popatlal shows them his trick of lifting and pushing the door to open it.",
    "title": "Sodhi क्यों तोड़ रहा है Popatlal Ke घर का दरवाज़ा?"
+  },
+  "4900": {
+   "added": "2026-12-22",
+   "aired": "2026-12-22",
+   "cast": [
+    "Sodhi",
+    "Popatlal",
+    "Chalu Pandey"
+   ],
+   "synopsis": "Inspector Chalu Pandey is dealing with another cyber fraud case (a man named Sukhilal whose hacked social media account sent insulting messages to his wife). Once Ratan, Popatlal, and Sodhi arrive, they explain how Ratan was tricked by a one-time-watch AI-generated video of Rupa and lost ₹7.5 lakh. They show Inspector Pandey the CCTV proof of the suspect recording the hospital background.",
+   "title": "Ratan को मिला चोर के खिलाफ सबूत?"
   }
  },
  "links": {
@@ -910,6 +921,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 21
+   },
+   {
+    "added": "2026-12-22",
+    "id": "CIjXpsJVnxs",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4882": [
@@ -1209,6 +1227,22 @@
    {
     "added": "2026-12-21",
     "id": "_LHaJeKO0GA",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4900": [
+   {
+    "added": "2026-12-22",
+    "id": "740xwDSJTyA",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-22",
+    "id": "BJohxumbA5w",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -2486,6 +2520,6 @@
    }
   ]
  },
- "updated": "2026-12-22T13:28Z",
+ "updated": "2026-12-22T16:09Z",
  "v": 1
 }
