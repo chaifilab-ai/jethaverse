@@ -235,6 +235,18 @@
    ],
    "synopsis": "Inspector Chalu Pandey is dealing with another cyber fraud case (a man named Sukhilal whose hacked social media account sent insulting messages to his wife). Once Ratan, Popatlal, and Sodhi arrive, they explain how Ratan was tricked by a one-time-watch AI-generated video of Rupa and lost ₹7.5 lakh. They show Inspector Pandey the CCTV proof of the suspect recording the hospital background.",
    "title": "Ratan को मिला चोर के खिलाफ सबूत?"
+  },
+  "4901": {
+   "added": "2026-12-23",
+   "aired": "2026-12-23",
+   "cast": [
+    "Bhide",
+    "Sodhi",
+    "Popatlal",
+    "Chalu Pandey"
+   ],
+   "synopsis": "Inspector Chalu Pandey is dealing with another cyber fraud case (a man named Sukhilal whose hacked social media account sent insulting messages to his wife). Once Ratan, Popatlal, and Sodhi arrive, they explain how Ratan was tricked by a one-time-watch AI-generated video of Rupa and lost ₹7.5 lakh. They show Inspector Pandey the CCTV proof of the suspect recording the hospital background.",
+   "title": "Hacker Ko Dhoondhte Hue Bhide Phansa Mushkil Mein??"
   }
  },
  "links": {
@@ -950,6 +962,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 0
+   },
+   {
+    "added": "2026-12-23",
+    "id": "u7fSE_gIMs4",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4883": [
@@ -1249,6 +1268,22 @@
    {
     "added": "2026-12-22",
     "id": "BJohxumbA5w",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4901": [
+   {
+    "added": "2026-12-23",
+    "id": "3ikUiZW2X5M",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-23",
+    "id": "JxmLI8RGXnQ",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -2571,6 +2606,6 @@
    }
   ]
  },
- "updated": "2026-12-23T13:28Z",
+ "updated": "2026-12-23T16:09Z",
  "v": 1
 }
