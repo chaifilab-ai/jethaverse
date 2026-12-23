@@ -65,12 +65,11 @@
    "added": "2026-12-02",
    "aired": "2026-12-02",
    "cast": [
-    "Bhide",
-    "Dr. Hathi",
+    "Jethalal",
     "Popatlal"
    ],
-   "synopsis": "Thinking Popatlal installed fake or defective appliances to impress them, the bride's family calls him a fraud, threatens to expose him on social media, and cancels the marriage proposal on the spot.",
-   "title": "Popatlal Ki बात सुनकर Hathi Aur Bhide Ko लगा झटका!"
+   "synopsis": "A power outage at Popatlal's home leads the bride's parents to call off the match, believing he deceived them. Furious, Popatlal blames Jethalal.",
+   "title": "Popatlal Blames Jethalal For His Misfortune"
   },
   "4884": {
    "added": "2026-12-03",
@@ -967,6 +966,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-23",
+    "id": "4Swo7tl0D-o",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 20
    }
   ],
   "4884": [
@@ -2565,6 +2571,6 @@
    }
   ]
  },
- "updated": "2026-12-23T01:32Z",
+ "updated": "2026-12-23T13:28Z",
  "v": 1
 }
