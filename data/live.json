@@ -247,6 +247,18 @@
    ],
    "synopsis": "Inspector Chalu Pandey is dealing with another cyber fraud case (a man named Sukhilal whose hacked social media account sent insulting messages to his wife). Once Ratan, Popatlal, and Sodhi arrive, they explain how Ratan was tricked by a one-time-watch AI-generated video of Rupa and lost ₹7.5 lakh. They show Inspector Pandey the CCTV proof of the suspect recording the hospital background.",
    "title": "Hacker Ko Dhoondhte Hue Bhide Phansa Mushkil Mein??"
+  },
+  "4902": {
+   "added": "2026-12-24",
+   "aired": "2026-12-24",
+   "cast": [
+    "Jethalal",
+    "Tapu",
+    "Bhide",
+    "Tapu Sena"
+   ],
+   "synopsis": "Gokuldham Society members meet at 8:30, waiting for Tapu Sena to share a plan to recover the ₹7.5 lakh stolen from Ratan in an AI-video cyber fraud.",
+   "title": "Late aane par jethalal ne bhide ko मारा ताना!"
   }
  },
  "links": {
@@ -992,6 +1004,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 20
+   },
+   {
+    "added": "2026-12-24",
+    "id": "nSkfwl1vbhU",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4884": [
@@ -1291,6 +1310,22 @@
    {
     "added": "2026-12-23",
     "id": "JxmLI8RGXnQ",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4902": [
+   {
+    "added": "2026-12-24",
+    "id": "dsp6m62gjIc",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-24",
+    "id": "MMX5kSAgSv4",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -2662,6 +2697,6 @@
    }
   ]
  },
- "updated": "2026-12-24T13:28Z",
+ "updated": "2026-12-24T16:08Z",
  "v": 1
 }
