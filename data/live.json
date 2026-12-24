@@ -75,10 +75,10 @@
    "added": "2026-12-03",
    "aired": "2026-12-03",
    "cast": [
-    "Popatlal"
+    "Jethalal"
    ],
-   "synopsis": "Heartbroken that the prospective bride and her family walked out on him, Popatlal refuses to replace his house wiring. He declares that he will live in the dark until he finally gets married, while the Gokuldham members try to convince him to reach out to the bride's family and explain the truth.",
-   "title": "Popatlal Ne Kyu Khaai Shaadi Nahi Karne Ki Kasam!"
+   "synopsis": "An electrician reveals the true reason behind the power outage. Is Jethalal's gadget overload responsible, or is another twist waiting to unfold?",
+   "title": "Power Cut's Suspense"
   },
   "4885": {
    "added": "2026-12-04",
@@ -1008,6 +1008,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 11
+   },
+   {
+    "added": "2026-12-24",
+    "id": "0mjGErxHtW8",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 0
    }
   ],
   "4885": [
@@ -2655,6 +2662,6 @@
    }
   ]
  },
- "updated": "2026-12-24T01:30Z",
+ "updated": "2026-12-24T13:28Z",
  "v": 1
 }
