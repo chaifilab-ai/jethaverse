@@ -1,7 +1,7 @@
 {
  "checked": {
-  "day": "2026-12-24",
-  "links": 911
+  "day": "2026-12-25",
+  "links": 935
  },
  "log": [
   {
@@ -1159,6 +1159,14 @@
   {
    "d": "2026-12-24",
    "t": "Episode 748: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Episode 749: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Episode 750: full-length link from Official channel added"
   }
  ],
  "need": {
