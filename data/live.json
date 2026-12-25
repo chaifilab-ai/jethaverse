@@ -84,11 +84,10 @@
    "added": "2026-12-04",
    "aired": "2026-12-04",
    "cast": [
-    "Jethalal",
-    "Popatlal"
+    "Champaklal"
    ],
-   "synopsis": "The matchmaker, Shubh Mangal, calls Tripti's mother, Shobha, to clear up the confusion about the power outage at Popatlal's house. He explains it was a wiring fault rather than deception, and that Popatlal is getting the entire house rewired.",
-   "title": "Kya Popatlal Mangega Jethalal Se Maafi!"
+   "synopsis": "Bapuji tells Shubhmangal faulty wiring caused the power cut, not electronics, and asks him to convince the bride's parents. Will he succeed?",
+   "title": "Bapuji's Call To Save The Alliance"
   },
   "4886": {
    "added": "2026-12-05",
@@ -1050,6 +1049,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-25",
+    "id": "JfUuUC8eu_o",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 19
    }
   ],
   "4886": [
@@ -2743,6 +2749,6 @@
    }
   ]
  },
- "updated": "2026-12-25T01:30Z",
+ "updated": "2026-12-25T13:19Z",
  "v": 1
 }
