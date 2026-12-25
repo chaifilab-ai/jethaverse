@@ -258,6 +258,16 @@
    ],
    "synopsis": "Gokuldham Society members meet at 8:30, waiting for Tapu Sena to share a plan to recover the ₹7.5 lakh stolen from Ratan in an AI-video cyber fraud.",
    "title": "Late aane par jethalal ne bhide ko मारा ताना!"
+  },
+  "4903": {
+   "added": "2026-12-25",
+   "aired": "2026-12-25",
+   "cast": [
+    "Tapu",
+    "Tapu Sena"
+   ],
+   "synopsis": "Gokuldham Society members meet at 8:30, waiting for Tapu Sena to share a plan to recover the ₹7.5 lakh stolen from Ratan in an AI-video cyber fraud.",
+   "title": "Apne hi Jaal me Kaise phase Gokuldham wale!?"
   }
  },
  "links": {
@@ -1033,6 +1043,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 0
+   },
+   {
+    "added": "2026-12-25",
+    "id": "lMan0o7IOaE",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4885": [
@@ -1332,6 +1349,22 @@
    {
     "added": "2026-12-24",
     "id": "MMX5kSAgSv4",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4903": [
+   {
+    "added": "2026-12-25",
+    "id": "BfTvAzPQzZg",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-25",
+    "id": "FlrQuLlX3lY",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -2749,6 +2782,6 @@
    }
   ]
  },
- "updated": "2026-12-25T13:19Z",
+ "updated": "2026-12-25T16:00Z",
  "v": 1
 }
