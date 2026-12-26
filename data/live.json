@@ -93,12 +93,10 @@
    "added": "2026-12-05",
    "aired": "2026-12-05",
    "cast": [
-    "Tapu",
-    "Popatlal",
-    "Tapu Sena"
+    "Popatlal"
    ],
-   "synopsis": "Tapu Sena talks excitedly about Popatlal's potential destination wedding and their dance performances. However, remembering how things often go wrong for Popatlal at the last minute, they decide to flip a coin to predict how the evening will go.",
-   "title": "लड़की वालों Ke Samne कैसे बचेगी Popatlal की इज्जत!"
+   "synopsis": "Eager to impress a prospective bride's family, Popatlal renovates the wiring in his house and prepares for their visit. As everything finally falls into place, he looks forward to making a lasting impression.",
+   "title": "Popatlal's House Gets A Makeover"
   },
   "4887": {
    "added": "2026-12-07",
@@ -1096,6 +1094,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-26",
+    "id": "HRyf0AQq3-s",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 17
    }
   ],
   "4887": [
@@ -2830,6 +2835,6 @@
    }
   ]
  },
- "updated": "2026-12-26T01:28Z",
+ "updated": "2026-12-26T13:14Z",
  "v": 1
 }
