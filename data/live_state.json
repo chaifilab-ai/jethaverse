@@ -1,29 +1,9 @@
 {
  "checked": {
-  "day": "2026-12-26",
-  "links": 901
+  "day": "2026-12-27",
+  "links": 881
  },
  "log": [
-  {
-   "d": "2026-11-26",
-   "t": "Episode 605: full-length link from Official channel added"
-  },
-  {
-   "d": "2026-11-26",
-   "t": "Episode 4858: full-length link from Official channel added"
-  },
-  {
-   "d": "2026-11-26",
-   "t": "New episode 4877 added: क्या Popatlal Time Par लगा पाएगा दिया! (highlights from Official channel)"
-  },
-  {
-   "d": "2026-11-26",
-   "t": "Episode 4877: क्या Popatlal Time Par लगा पाएगा दिया! (highlights from Sony SAB) added"
-  },
-  {
-   "d": "2026-11-26",
-   "t": "Episode 4859: highlights from Official channel added"
-  },
   {
    "d": "2026-11-26",
    "t": "Episode 4859: highlights from Sony SAB added"
@@ -1203,11 +1183,29 @@
   {
    "d": "2026-12-26",
    "t": "Episode 4904: Society walo ke hath laga hackaro ka solid proof! (highlights from Sony SAB) added"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Episode 756: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Episode 757: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Episode 758: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Episode 759: full-length link from Official channel added"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Episode 760: full-length link from Official channel added"
   }
  ],
- "need": {
-  "4886": "2026-12-08"
- },
+ "need": {},
  "seen": {
   "P-RnJ-kvpJY": "2026-12-01"
  },
