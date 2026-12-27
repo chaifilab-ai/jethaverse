@@ -102,11 +102,10 @@
    "added": "2026-12-07",
    "aired": "2026-12-07",
    "cast": [
-    "Sodhi",
     "Popatlal"
    ],
-   "synopsis": "Downstairs in the compound, the rest of the Gokuldham members anxiously wait for updates. Once they get a voice message confirming that the AC is working and the bride's family is happy, Sodhi rushes off to bring a dhol so they're ready to celebrate as soon as the marriage is finalized.",
-   "title": "क्या हो जाएगी Popatlal की शादी पक्की!"
+   "synopsis": "Popatlal repairs the wiring in his home and invites a prospective bride’s parents over. As society members gather, will the proposal get a green signal?",
+   "title": "Will Popatlal Find His Match?"
   },
   "4888": {
    "added": "2026-12-08",
@@ -1134,6 +1133,13 @@
     "added": "2026-12-07",
     "id": "M_i6jhaioCI",
     "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 0
+   },
+   {
+    "added": "2026-12-27",
+    "id": "61ikKtvG7v8",
+    "kind": "full",
     "label": "Sony SAB",
     "minutes": 0
    }
@@ -2916,6 +2922,6 @@
    }
   ]
  },
- "updated": "2026-12-27T00:57Z",
+ "updated": "2026-12-27T18:09Z",
  "v": 1
 }
