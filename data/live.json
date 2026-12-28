@@ -277,6 +277,18 @@
    ],
    "synopsis": "To avoid alerting the hackers, Inspector Pandey and his team arrive in plain clothes, while only a few Gokuldham members (Jethalal, Bhide, Ratan, Sodhi, and Popatlal) head to the spot with Shafi—just as the hackers are packing up to leave the country.",
    "title": "Society walo ke hath laga hackaro ka solid proof!"
+  },
+  "4905": {
+   "added": "2026-12-28",
+   "aired": "2026-12-28",
+   "cast": [
+    "Jethalal",
+    "Bhide",
+    "Sodhi",
+    "Popatlal"
+   ],
+   "synopsis": "To avoid alerting the hackers, Inspector Pandey and his team arrive in plain clothes, while only a few Gokuldham members (Jethalal, Bhide, Ratan, Sodhi, and Popatlal) head to the spot with Shafi—just as the hackers are packing up to leave the country.",
+   "title": "Popatlal Ki बात सुनकर गहरी सोच में पड़ Gaya Jetha!"
   }
  },
  "links": {
@@ -1119,6 +1131,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 17
+   },
+   {
+    "added": "2026-12-28",
+    "id": "wNHRb2umreE",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4887": [
@@ -1411,6 +1430,22 @@
    {
     "added": "2026-12-26",
     "id": "asIzyXboUAM",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4905": [
+   {
+    "added": "2026-12-28",
+    "id": "BkXrOueEh68",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-28",
+    "id": "knyPiQXfFEs",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -2958,8 +2993,17 @@
     "label": "Official channel",
     "minutes": 20
    }
+  ],
+  "765": [
+   {
+    "added": "2026-12-28",
+    "id": "TiO0zPw4Ri0",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
   ]
  },
- "updated": "2026-12-27T22:31Z",
+ "updated": "2026-12-28T20:12Z",
  "v": 1
 }
