@@ -111,12 +111,10 @@
    "added": "2026-12-08",
    "aired": "2026-12-08",
    "cast": [
-    "Champaklal",
-    "Dr. Hathi",
     "Popatlal"
    ],
-   "synopsis": "Concerned about Popatlal's bizarre behavior, Champaklal asks Dr. Hathi to check him up. Dr. Hathi confirms Popatlal is completely fine, leaving everyone demanding to know why he rejected Trupti and why he's so happy about it.",
-   "title": "Popatlal Ne Kyu Reject Kar Diya Ladki Walo Ko!"
+   "synopsis": "Gokuldham rejoices as the bride and her parents accept Popatlal’s marriage proposal, but he shocks everyone by rejecting it at the last moment.",
+   "title": "Popatlal Calls Off The Marriage Proposal"
   },
   "4889": {
    "added": "2026-12-09",
@@ -1161,6 +1159,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 0
+   },
+   {
+    "added": "2026-12-29",
+    "id": "5upX83BfZb8",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4888": [
@@ -1177,6 +1182,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-29",
+    "id": "wVo4YJhxrEU",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 18
    }
   ],
   "4889": [
@@ -3002,8 +3014,45 @@
     "label": "Official channel",
     "minutes": 20
    }
+  ],
+  "767": [
+   {
+    "added": "2026-12-29",
+    "id": "4La_gAwx0nc",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
+   }
+  ],
+  "768": [
+   {
+    "added": "2026-12-29",
+    "id": "AmJJB-44zw0",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
+  ],
+  "769": [
+   {
+    "added": "2026-12-29",
+    "id": "-I9P7hfzITY",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
+  ],
+  "770": [
+   {
+    "added": "2026-12-29",
+    "check": 1,
+    "id": "HJklpDYbQsA",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 20
+   }
   ]
  },
- "updated": "2026-12-28T20:12Z",
+ "updated": "2026-12-29T15:15Z",
  "v": 1
 }
