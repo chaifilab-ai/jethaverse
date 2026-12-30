@@ -301,6 +301,20 @@
    ],
    "synopsis": "To avoid alerting the hackers, Inspector Pandey and his team arrive in plain clothes, while only a few Gokuldham members (Jethalal, Bhide, Ratan, Sodhi, and Popatlal) head to the spot with Shafi—just as the hackers are packing up to leave the country.",
    "title": "Tapu ने Bhide के सामने की Sonu की तारीफ!"
+  },
+  "4907": {
+   "added": "2026-12-30",
+   "aired": "2026-12-30",
+   "cast": [
+    "Jethalal",
+    "Bhide",
+    "Sodhi",
+    "Popatlal",
+    "Bagha",
+    "Nattu Kaka"
+   ],
+   "synopsis": "To avoid alerting the hackers, Inspector Pandey and his team arrive in plain clothes, while only a few Gokuldham members (Jethalal, Bhide, Ratan, Sodhi, and Popatlal) head to the spot with Shafi—just as the hackers are packing up to leave the country.",
+   "title": "Jethalal ने सुन ली Bagha और Nattu की बातें!"
   }
  },
  "links": {
@@ -1203,6 +1217,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 18
+   },
+   {
+    "added": "2026-12-30",
+    "id": "A7oQRkzHqEE",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4889": [
@@ -1491,6 +1512,22 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   }
+  ],
+  "4907": [
+   {
+    "added": "2026-12-30",
+    "id": "W7z6voD7iYE",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-30",
+    "id": "z5CS8BCTrZI",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 9
    }
   ],
   "601": [
@@ -3109,8 +3146,27 @@
     "label": "Official channel",
     "minutes": 19
    }
+  ],
+  "774": [
+   {
+    "added": "2026-12-30",
+    "id": "RO6PqKZ6UYs",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 19
+   }
+  ],
+  "775": [
+   {
+    "added": "2026-12-30",
+    "check": 1,
+    "id": "mncRwffNPNo",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 19
+   }
   ]
  },
- "updated": "2026-12-29T21:52Z",
+ "updated": "2026-12-30T17:11Z",
  "v": 1
 }
