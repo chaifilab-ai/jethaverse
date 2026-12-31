@@ -130,8 +130,8 @@
    "added": "2026-12-10",
    "aired": "2026-12-10",
    "cast": [],
-   "synopsis": "Rupa asks one of her social media followers, Teekhalal, to stop Ratan on his way to work and make him drink tea so he doesn't start his day with bad luck. Ratan is initially annoyed, but after having the tea, he appreciates Rupa's followers for helping out.",
-   "title": "Mahila Mandal की Party में किसने जमाया रंग!"
+   "synopsis": "Rupa Bhabi grows anxious when Ratan leaves without having tea. Fearing it may bring bad luck, she asks Thikalal that if he spots Ratan, he must make sure he drinks it.",
+   "title": "Will Ratan Drink The Tea?"
   },
   "4891": {
    "added": "2026-12-11",
@@ -315,6 +315,27 @@
    ],
    "synopsis": "To avoid alerting the hackers, Inspector Pandey and his team arrive in plain clothes, while only a few Gokuldham members (Jethalal, Bhide, Ratan, Sodhi, and Popatlal) head to the spot with Shafi—just as the hackers are packing up to leave the country.",
    "title": "Jethalal ने सुन ली Bagha और Nattu की बातें!"
+  },
+  "4908": {
+   "added": "2026-12-31",
+   "aired": "2026-12-31",
+   "cast": [
+    "Jethalal",
+    "Daya",
+    "Tapu",
+    "Champaklal",
+    "Taarak",
+    "Anjali",
+    "Iyer",
+    "Babita",
+    "Bhide",
+    "Madhavi",
+    "Sonu",
+    "Bagha",
+    "Nattu Kaka"
+   ],
+   "synopsis": "Cast: --------- Dilip Joshi as Jethalal Champaklal Gada Disha Vakani as Daya Jethalal Gada Nitish Bhaluni / Raj Anadkat / Bhavya Gandhi as Tipendra Jethalal Gada (Tapu) Amit Bhatt as Champaklal Jayantilal Gada Sachin Shroff / Shailesh Lodha as Taarak Mehta Sunayana Fozdar / Neha Mehta as Anjali Taarak Mehta Tanuj Mahashabde as Krishnan Subramaniam Iyer Munmun Dutta as Babita Krishnan Iyer Mandar Chandwadkar as Aatmaram Tukaram Bhide Sonalika Joshi as Madhvi Aatmaram Bhide Jheel Mehta / Nidhi Bhanushali / Palak Sidhwani / Khushi Mali as Sonalika Aatmaram Bhide (Sonu) Gurucharan Singh / Balwinde",
+   "title": "Nattu kaka Bagha की मांग ने उड़ाई Jethalal की नींद"
   }
  },
  "links": {
@@ -1240,6 +1261,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-31",
+    "id": "bt04VXOBlYI",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 21
    }
   ],
   "4890": [
@@ -1256,6 +1284,13 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
+   },
+   {
+    "added": "2026-12-31",
+    "id": "WQKj8R494k8",
+    "kind": "full",
+    "label": "Sony SAB",
+    "minutes": 16
    }
   ],
   "4891": [
@@ -1528,6 +1563,22 @@
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 9
+   }
+  ],
+  "4908": [
+   {
+    "added": "2026-12-31",
+    "id": "vkz36TePSe8",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 10
+   },
+   {
+    "added": "2026-12-31",
+    "id": "G4kwvNLgWE0",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
    }
   ],
   "601": [
@@ -3214,6 +3265,6 @@
    }
   ]
  },
- "updated": "2026-12-30T23:50Z",
+ "updated": "2026-12-31T17:24Z",
  "v": 1
 }
