@@ -336,6 +336,25 @@
    ],
    "synopsis": "Cast: --------- Dilip Joshi as Jethalal Champaklal Gada Disha Vakani as Daya Jethalal Gada Nitish Bhaluni / Raj Anadkat / Bhavya Gandhi as Tipendra Jethalal Gada (Tapu) Amit Bhatt as Champaklal Jayantilal Gada Sachin Shroff / Shailesh Lodha as Taarak Mehta Sunayana Fozdar / Neha Mehta as Anjali Taarak Mehta Tanuj Mahashabde as Krishnan Subramaniam Iyer Munmun Dutta as Babita Krishnan Iyer Mandar Chandwadkar as Aatmaram Tukaram Bhide Sonalika Joshi as Madhvi Aatmaram Bhide Jheel Mehta / Nidhi Bhanushali / Palak Sidhwani / Khushi Mali as Sonalika Aatmaram Bhide (Sonu) Gurucharan Singh / Balwinde",
    "title": "Nattu kaka Bagha की मांग ने उड़ाई Jethalal की नींद"
+  },
+  "4909": {
+   "added": "2027-01-01",
+   "aired": "2027-01-01",
+   "cast": [
+    "Jethalal",
+    "Daya",
+    "Tapu",
+    "Champaklal",
+    "Taarak",
+    "Anjali",
+    "Iyer",
+    "Babita",
+    "Bhide",
+    "Madhavi",
+    "Sonu"
+   ],
+   "synopsis": "Cast: --------- Dilip Joshi as Jethalal Champaklal Gada Disha Vakani as Daya Jethalal Gada Nitish Bhaluni / Raj Anadkat / Bhavya Gandhi as Tipendra Jethalal Gada (Tapu) Amit Bhatt as Champaklal Jayantilal Gada Sachin Shroff / Shailesh Lodha as Taarak Mehta Sunayana Fozdar / Neha Mehta as Anjali Taarak Mehta Tanuj Mahashabde as Krishnan Subramaniam Iyer Munmun Dutta as Babita Krishnan Iyer Mandar Chandwadkar as Aatmaram Tukaram Bhide Sonalika Joshi as Madhvi Aatmaram Bhide Jheel Mehta / Nidhi Bhanushali / Palak Sidhwani / Khushi Mali as Sonalika Aatmaram Bhide (Sonu) Gurucharan Singh / Balwinde",
+   "title": "Jethalal ने Santa के लिए गाया गाना!"
   }
  },
  "links": {
@@ -1291,6 +1310,13 @@
     "kind": "full",
     "label": "Sony SAB",
     "minutes": 16
+   },
+   {
+    "added": "2027-01-01",
+    "id": "5B2n5-_7pOQ",
+    "kind": "full",
+    "label": "Official channel",
+    "minutes": 22
    }
   ],
   "4891": [
@@ -1576,6 +1602,22 @@
    {
     "added": "2026-12-31",
     "id": "G4kwvNLgWE0",
+    "kind": "highlights",
+    "label": "Sony SAB",
+    "minutes": 10
+   }
+  ],
+  "4909": [
+   {
+    "added": "2027-01-01",
+    "id": "0MmnHrsXBIs",
+    "kind": "highlights",
+    "label": "Official channel",
+    "minutes": 11
+   },
+   {
+    "added": "2027-01-01",
+    "id": "wJn4xGRMZ9o",
     "kind": "highlights",
     "label": "Sony SAB",
     "minutes": 10
@@ -3312,6 +3354,6 @@
    }
   ]
  },
- "updated": "2026-12-31T23:45Z",
+ "updated": "2027-01-01T17:37Z",
  "v": 1
 }
