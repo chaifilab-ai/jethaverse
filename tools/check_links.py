@@ -128,8 +128,11 @@ def main():
     ids = todays_ids(base, live, state, day, everything)
     print("checking %d of %d links" % (len(ids), len(C.all_links(base, live))))
     changes, touched = check(base, live, state, ids)
+    ring = C.alarm(state, "checking the links", changes is None)
     if changes is None:
-        sys.exit(3)
+        if not dry:
+            C.save_json(C.STATE, state)
+        sys.exit(3 if ring else 0)
     pool = C.load_json(C.POOL, {})
     need = touched | {int(n) for n in state["need"]}
     changes += replace(base, live, state, pool, need)

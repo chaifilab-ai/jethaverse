@@ -127,6 +127,18 @@ class Reading(unittest.TestCase):
         self.assertEqual(self.read(None, []), ([], False))
 
 
+class Alarm(unittest.TestCase):
+    def test_only_a_full_day_of_trouble_fails_a_run_and_once_a_day(self):
+        import datetime as d
+        st = {"trouble": {}}
+        t0 = d.datetime(2027, 1, 2, 6, 0, tzinfo=d.timezone.utc)
+        at = lambda h, bad: C.alarm(st, "x", bad, t0 + d.timedelta(hours=h))
+        self.assertEqual([at(h, True) for h in (0, 3, 23, 24, 27, 47, 48)], [False, False, False, True, False, False, True])
+        self.assertFalse(at(50, False))          # works again: forgotten
+        self.assertEqual(st["trouble"], {})
+        self.assertFalse(at(51, True))           # and the next trouble starts a new day
+
+
 class Sync(unittest.TestCase):
     def test_sony_highlights_text_wins_and_a_cast_list_is_no_synopsis(self):
         live, st = fresh()

@@ -75,6 +75,7 @@ def load_state():
     st.setdefault("seen", {})      # video id -> day it was looked at and left out (not an episode, too short, ...)
     st.setdefault("strikes", {})   # video id -> {"n": times it answered "gone", "first": day, "last": day}
     st.setdefault("need", {})      # episode number -> day its last full-length link died (a replacement is wanted)
+    st.setdefault("trouble", {})   # what could not be done -> when it first failed (or when the last alarm was raised)
     st.setdefault("log", [])       # newest last: {"d": day, "t": text}
     return st
 
@@ -83,6 +84,25 @@ def log(state, text):
     state["log"].append({"d": today(), "t": text})
     del state["log"][:-300]
     print(" *", text)
+
+
+ALARM_HOURS = 24
+
+
+def alarm(state, what, bad, now=None):
+    """Should this run show as failed (GitHub then emails the owner)? YouTube refuses cloud machines for a few hours on
+    many days and the next run catches up, so only trouble lasting a full day is worth an email, and then one a day."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    if not bad:
+        state["trouble"].pop(what, None)
+        return False
+    since = state["trouble"].setdefault(what, now.strftime("%Y-%m-%dT%H:%MZ"))
+    began = datetime.datetime.strptime(since, "%Y-%m-%dT%H:%MZ").replace(tzinfo=datetime.timezone.utc)
+    if now - began < datetime.timedelta(hours=ALARM_HOURS):
+        print("trouble with %s since %s: no alarm yet, the next run tries again" % (what, since))
+        return False
+    state["trouble"][what] = now.strftime("%Y-%m-%dT%H:%MZ")
+    return True
 
 
 for _stream in (sys.stdout, sys.stderr):  # a console that cannot show Hindi prints "?" instead of stopping the run

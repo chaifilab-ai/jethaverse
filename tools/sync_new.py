@@ -189,16 +189,18 @@ def main():
         feeds[ch["key"]] = items
         if not ok:
             failed.append(ch["label"])
-    before = (len(live["links"]), len(live["episodes"]), len(state["seen"]))
+    size = lambda: (len(live["links"]), len(live["episodes"]), len(state["seen"]), dict(state["trouble"]))
+    before = size()
     changes = sync(base, live, state, feeds)
     print("%d change(s)" % len(changes))
-    if not dry and (changes or before != (len(live["links"]), len(live["episodes"]), len(state["seen"])) or not os.path.exists(C.LIVE)):
+    ring = C.alarm(state, "reading the channels", len(failed) == len(C.CHANNELS))
+    if not dry and (changes or before != size() or not os.path.exists(C.LIVE)):
         C.save_json(C.LIVE, live)
         C.save_json(C.STATE, state)
     if failed:
         print("could not read:", ", ".join(failed))
-    if len(failed) == len(C.CHANNELS):
-        sys.exit(2)  # nothing could be read at all: make the run show as failed
+    if ring:
+        sys.exit(2)  # nothing could be read for a whole day: make the run show as failed
 
 
 if __name__ == "__main__":

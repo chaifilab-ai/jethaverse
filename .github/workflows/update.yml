@@ -8,7 +8,7 @@
 # By hand:        Actions tab -> "Update and publish" -> Run workflow.
 #
 # No secrets and no API key: the scripts read public feeds and pages only.
-# If a run fails (YouTube unreachable, or a test caught a bad change), GitHub emails the repository owner and the
+# If a run fails (YouTube unreachable for a full day, or a test caught a bad change), GitHub emails the repository owner and the
 # site keeps showing its last good list.
 name: Update and publish
 

@@ -2,6 +2,12 @@
 
 All notable changes to Gokuldham Guide. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.14.1] — 2027-01-02
+
+### Fixed
+
+- **"Run failed" emails almost every day.** All 16 failed runs since 15 December ended at the same step: YouTube did not answer the updater for a few hours. The site was never affected. Besides the second way in added in 3.14.0, a run now fails (and emails) only when YouTube could not be read for a full day, and then once a day at most (`alarm` in `tools/live_common.py`). A failing test still fails the run at once.
+
 ## [3.14.0] — 2027-01-02
 
 New episodes are easy to see, and arrive without closing the app.
