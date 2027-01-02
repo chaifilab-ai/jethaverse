@@ -1,6 +1,6 @@
 """The automation's rules (tools/live_common.py, sync_new.py, check_links.py), with YouTube faked.
 Run:  python -m unittest tests.test_live      (from the project folder)"""
-import os, sys, unittest
+import json, os, sys, unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
 import live_common as C
@@ -91,7 +91,82 @@ class Titles(unittest.TestCase):
         self.assertEqual(C.story_verdict("", 601, text_of), "no text")
 
 
+    def test_uploads_from_a_channel_page(self):
+        row = {"lockupViewModel": {"contentId": "AAAAAAAAAAA", "metadata": {"lockupMetadataViewModel": {"title": {"content": "NEW! Ep 4909 - Santa"}}},
+                                   "contentImage": {"thumbnailBadgeViewModel": {"text": "9:57"}}}}
+        old = {"playlistVideoRenderer": {"videoId": "BBBBBBBBBBB", "title": {"runs": [{"text": "Full Episode "}, {"text": "4891"}]}, "lengthSeconds": "1260"}}
+        found = {"videoRenderer": {"videoId": "CCCCCCCCCCC", "title": {"simpleText": "x"}, "lengthText": {"simpleText": "1:02:03"}}}
+        page = "<script>var ytInitialData = " + json.dumps({"a": [row, {"b": old}, found, row]}) + ";</script><script>var x = {};</script>"
+        self.assertEqual([(i["id"], i["title"], i["seconds"]) for i in C.parse_uploads(page)],
+                         [("AAAAAAAAAAA", "NEW! Ep 4909 - Santa", 597), ("BBBBBBBBBBB", "Full Episode 4891", 1260), ("CCCCCCCCCCC", "x", 3723)])
+        self.assertEqual(C.parse_uploads("nothing here"), [])
+        self.assertEqual(C.parse_uploads("ytInitialData = {broken"), [])
+
+
+class Reading(unittest.TestCase):
+    """The feeds answer 503 on some days; the upload pages then carry the run."""
+    def read(self, fed, pages):
+        keep = C.feed, C.page_uploads
+        C.feed, C.page_uploads = (lambda i: fed), (lambda i: pages)
+        try:
+            return sync_new.read_channel(C.CHANNELS[0])
+        finally:
+            C.feed, C.page_uploads = keep
+
+    def test_feed_down_pages_up(self):
+        items, ok = self.read(None, [{"id": E, "title": "t", "desc": "", "published": "", "seconds": 600}])
+        self.assertTrue(ok)
+        self.assertEqual([i["id"] for i in items], [E])
+
+    def test_both(self):
+        items, ok = self.read([{"id": E, "title": "t", "desc": "text", "published": "p"}],
+                              [{"id": E, "title": "t", "desc": "", "published": "", "seconds": 600}, {"id": F, "title": "u", "desc": "", "published": "", "seconds": 60}])
+        self.assertEqual([(i["id"], i["desc"], i["seconds"]) for i in items], [(E, "text", 600), (F, "", 60)])
+
+    def test_nothing_answers(self):
+        self.assertEqual(self.read(None, []), ([], False))
+
+
 class Sync(unittest.TestCase):
+    def test_sony_highlights_text_wins_and_a_cast_list_is_no_synopsis(self):
+        live, st = fresh()
+        cast = "Cast:\n---------\nDilip Joshi as Jethalal Champaklal Gada\nDisha Vakani as Daya Jethalal Gada"
+        self.assertEqual(C.synopsis_from("official", cast, 4877), ("", ""))
+        self.assertEqual(C.synopsis_from("official", "Television Adaptation and Designed By: Asit Kumarr Modi", 4877), ("", ""))
+        shop = "Bagha asks Jethalal to arrive late at Gada Electronics today."  # the shop is part of many stories
+        advert = "Step into Jethalal's world with Gada Electronics! Manage the shop, tackle quirky customers."
+        self.assertEqual(C.synopsis_from("official", advert + "\n\n" + shop + "\n\n" + cast, 4877), ("", shop))
+        sab = "Episode 4877: A Morning Twist\n--------------\nBagha asks Jethalal to come late.\n\nStar Cast - Dilip Joshi, Disha Vakani"
+        sync_new.sync(base(), live, st, {
+            "official": [{"id": E, "title": "NEW! Ep 4877 - Subah | Taarak Mehta", "desc": "The story of three days ago, pasted here once again.", "published": "", "seconds": 600}],
+            "sab": [{"id": F, "title": "NEW! Taarak Mehta Ka Ooltah Chashmah | Ep 4877 | 25 Nov 2026 | Teaser", "desc": sab, "published": "", "seconds": 600}]})
+        ep = live["episodes"]["4877"]
+        self.assertEqual((ep["title"], ep["synopsis"], ep["cast"]), ("A Morning Twist", "Bagha asks Jethalal to come late.", ["Jethalal", "Bagha"]))
+
+    def test_yesterdays_story_is_not_given_to_today(self):
+        live, st = fresh()
+        def up(i, n, name, story):
+            return {"id": i, "title": "NEW! Ep %d - %s | Taarak Mehta" % (n, name), "desc": story, "published": "", "seconds": 600}
+        story = "Popatlal runs to the shop to buy a box of matches."
+        feeds = {"official": [up(E, 4877, "Pehla Din", story), up(F, 4878, "Doosra Din", story)]}
+        sync_new.sync(base(), live, st, feeds)
+        self.assertEqual([live["episodes"][n]["synopsis"] for n in ("4877", "4878")], [story, ""])
+        self.assertEqual(live["episodes"]["4878"]["title"], "Doosra Din")
+        sync_new.sync(base(), live, st, feeds)
+        self.assertEqual(live["episodes"]["4878"]["synopsis"], "")
+
+    def test_an_episode_found_without_a_description_is_completed_later(self):
+        live, st = fresh()
+        up = {"id": E, "title": "NEW! Ep 4877 - Diya | Taarak Mehta", "desc": "", "published": "", "seconds": 600}
+        nothing = lambda vid: {"seconds": 0, "title": "", "desc": "", "published": "", "status": "LOGIN_REQUIRED"}
+        sync_new.sync(base(), live, st, {"official": [up]}, info=nothing)
+        self.assertEqual((live["episodes"]["4877"]["synopsis"], live["episodes"]["4877"]["aired"]), ("", ""))
+        up = dict(up, desc="Popatlal rushes to Abdul's store to buy matches, but gets delayed.", published="2026-11-25T15:30:02+00:00")
+        self.assertEqual(len(sync_new.sync(base(), live, st, {"official": [up]}, info=nothing)), 1)
+        ep = live["episodes"]["4877"]
+        self.assertEqual((ep["synopsis"][:15], ep["aired"], ep["cast"]), ("Popatlal rushes", "2026-11-25", ["Popatlal", "Abdul"]))
+        self.assertEqual(sync_new.sync(base(), live, st, {"official": [up]}, info=nothing), [])  # and only once
+
     def test_full_upload_of_a_known_episode_is_added_as_a_backup(self):
         live, st = fresh()
         feeds = {"official": [{"id": E, "title": "SE 02 EP 601 - Sodhi Ko Hua Pet Dard | Taarak Mehta Ka Ooltah Chashmah", "desc": "", "published": ""}]}

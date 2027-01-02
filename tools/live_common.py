@@ -183,6 +183,69 @@ def lengths(channel_id):
     return out
 
 
+def _rows(node, out):
+    """Every video row in a page's data, whichever of YouTube's layouts it came in: (id, title, the row itself)."""
+    if isinstance(node, dict):
+        r = node.get("lockupViewModel")
+        if isinstance(r, dict) and r.get("contentId"):
+            t = ((r.get("metadata") or {}).get("lockupMetadataViewModel") or {}).get("title") or {}
+            out.append((r["contentId"], t.get("content") or "", r))
+        for k in ("playlistVideoRenderer", "videoRenderer", "gridVideoRenderer"):
+            r = node.get(k)
+            if isinstance(r, dict) and r.get("videoId"):
+                t = r.get("title") or {}
+                out.append((r["videoId"], t.get("simpleText") or "".join(x.get("text", "") for x in t.get("runs") or []), r))
+        for v in node.values():
+            _rows(v, out)
+    elif isinstance(node, list):
+        for v in node:
+            _rows(v, out)
+    return out
+
+
+def parse_uploads(page):
+    """[{"id", "title", "desc": "", "published": "", "seconds"}] from a YouTube page that lists videos, in page order."""
+    m = re.search(r"ytInitialData\s*=\s*", page)
+    if not m:
+        return []
+    try:
+        data, _ = json.JSONDecoder().raw_decode(page, m.end())
+    except ValueError:
+        return []
+    out, seen = [], set()
+    for vid, title, row in _rows(data, []):
+        if vid in seen or not title or not re.fullmatch(r"[\w-]{11}", vid):
+            continue
+        seen.add(vid)
+        sec = int(row["lengthSeconds"]) if str(row.get("lengthSeconds") or "").isdigit() else 0
+        text = (row.get("lengthText") or {}).get("simpleText") or ""
+        if not text:
+            b = BADGE.search(json.dumps(row, separators=(",", ":")))
+            text = b.group(1) if b else ""
+        if not sec and re.fullmatch(r"[\d:]+", text):
+            for part in text.split(":"):
+                sec = sec * 60 + int(part)
+        out.append({"id": vid, "title": title, "desc": "", "published": "", "seconds": sec})
+    return out
+
+
+def page_uploads(channel_id):
+    """The channel's newest uploads from its public pages: about 100 long videos and 100 of any kind, with titles and
+    lengths. It is the second way in besides feed(): the feeds answer 503 for hours on some days, and they list only 15
+    uploads, which Sony SAB (dozens a day) pushes out between two runs. Returns [] when no page can be read."""
+    out, seen = [], set()
+    urls = ["https://www.youtube.com/playlist?list=" + p + channel_id[2:] for p in ("UULF", "UU")]
+    for u in urls + ["https://www.youtube.com/channel/" + channel_id + "/videos"]:
+        if "/videos" in u and out:
+            break  # only needed where the two playlists come back empty
+        status, body = http_get(u)
+        for it in parse_uploads(body.decode("utf-8", "replace")) if status == 200 else []:
+            if it["id"] not in seen:
+                seen.add(it["id"])
+                out.append(it)
+    return out
+
+
 def deep_list(channel_id, count):
     """Optional: the newest `count` uploads (id, title, length) through yt-dlp, for runs that want to look further back
     than the feed's 15. Returns [] when yt-dlp is not installed or the listing fails."""
@@ -314,13 +377,13 @@ def decide_kind(parsed, seconds):
     return None
 
 
-BOILER = re.compile(r"https?://|click here|subscribe|#\w|play now|are you ready|gada electronics|we bring to you|about (?:the show|taarak)|"
+BOILER = re.compile(r"^cast\b|dilip joshi|disha vakani|https?://|click here|subscribe|#\w|play now|are you ready|step into jethalal|manage the shop|television adaptation|(?:designed|directed|written) by|we bring to you|about (?:the show|taarak)|"
                     r"show name|star cast|produced by|episodes? no\b|sonyliv|sony liv|keep watching|coming up next", re.I)
 
 
 def synopsis_from(channel, desc, n):
     """-> (title or "", synopsis or "") read from a video description.
-    Sony SAB full episodes carry "Episode 4858: Title / ------ / synopsis" (trusted only when the number is this episode's:
+    Sony SAB videos carry "Episode 4858: Title / ------ / synopsis" (trusted only when the number is this episode's:
     their short videos often carry the previous day's text). The official channel puts a one-paragraph synopsis between
     its subscribe line and its adverts."""
     desc = (desc or "").replace("\r", "")

@@ -1,6 +1,7 @@
 # JethaVerse: keep the episode list current and publish the site.
 #
-# Every 3 hours:  look for new uploads on the three YouTube channels (tools/sync_new.py) and, once a day, check a
+# Every 3 hours, and hourly on India's evening:
+#                 look for new uploads on the three YouTube channels (tools/sync_new.py) and, once a day, check a
 #                 seventh of the guide's links (tools/check_links.py). What they find goes into data/live.json, which is
 #                 saved back to this repository and published with the site.
 # On every push:  run the tests and publish the site (GitHub Pages, "Source: GitHub Actions").
@@ -14,6 +15,7 @@ name: Update and publish
 on:
   schedule:
     - cron: "23 */3 * * *"
+    - cron: "48 15-18 * * *"  # 9:18 pm to 12:18 am in India, when the day's episode goes up (GitHub skips some runs when busy)
   push:
     branches: [main]
   workflow_dispatch:

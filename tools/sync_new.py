@@ -3,7 +3,8 @@
 Run from the project folder:   python tools/sync_new.py            (add --deep 150 to look further back, needs yt-dlp;
                                                                     add --dry to print what it would do and save nothing)
 
-What it reads: the upload feeds of the official show channel, Sony SAB and Sony PAL (see tools/live_common.py).
+What it reads: the upload feeds of the official show channel, Sony SAB and Sony PAL, and the same channels' public
+upload pages, which list about 100 videos and still answer when the feeds do not (see tools/live_common.py).
 What it does with an upload whose title names an episode number:
   * a full-length video (15+ minutes) of an episode the guide already has  -> one more place to watch it; it becomes the
     main link only when the episode had no full-length link
@@ -15,6 +16,7 @@ What it does with an upload whose title names an episode number:
 Everything else (Shorts, precaps, "coming up next", compilations, clips without a number) is left out.
 """
 import os, sys
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import live_common as C
@@ -23,6 +25,56 @@ from characters import detect_cast
 LABEL = {c["key"]: c["label"] for c in C.CHANNELS}
 ORDER = {"official": 0, "sab": 1, "pal": 2}
 MAX_LOOKUPS = 60  # video pages read per run, to stay gentle
+
+
+def own_text(live, n, kind, title, synopsis):
+    """Both channels sometimes paste one day's text under the next day's highlights. Text another new episode already
+    has is dropped (better no story than the wrong one); a full episode's text is always taken."""
+    if kind == "full":
+        return title, synopsis
+    others = [e for k, e in live["episodes"].items() if int(k) != n]
+    return ("" if any(e["title"] == title for e in others) else title,
+            "" if any(e["synopsis"] == synopsis for e in others) else synopsis)
+
+
+def fill_gaps(live, feeds):
+    """A video found on an upload page comes without its description. When the feed (which has it) lists the same video
+    later, complete the episode: synopsis, air date, and Sony's English title. Returns the numbers."""
+    owner = {x["id"]: (int(n), x["kind"]) for n, xs in live["links"].items() if n in live["episodes"] for x in xs}
+    done = []
+    for key, items in feeds.items():
+        for it in items or []:
+            if it["id"] not in owner or not (it.get("desc") or it.get("published")):
+                continue
+            n, kind = owner[it["id"]]
+            ep, was = live["episodes"][str(n)], dict(live["episodes"][str(n)])
+            title, synopsis = own_text(live, n, kind, *C.synopsis_from(key, it.get("desc") or "", n))
+            if key == "sab" and (title or synopsis) and (kind == "full" or not C.full_links(None, live, n)):
+                ep["title"], ep["synopsis"] = title or ep["title"], synopsis or ep["synopsis"]
+            elif synopsis and not ep["synopsis"]:
+                ep["synopsis"] = synopsis
+            if not ep["aired"] and kind == "highlights":
+                ep["aired"] = C.aired_from_published(it.get("published") or "")
+            if ep != was:
+                ep["cast"] = detect_cast(ep["title"] + " " + ep["synopsis"])
+                done.append(n)
+    return done
+
+
+def read_channel(ch, deep=0):
+    """-> (uploads, could the channel be read at all). Feed entries first: they carry the description and the time."""
+    fed = C.feed(ch["id"])
+    pages = C.page_uploads(ch["id"])
+    items, secs = list(fed or []), {i["id"]: i["seconds"] for i in pages}
+    for more in [pages] + ([C.deep_list(ch["id"], deep)] if deep else []):
+        have = {i["id"] for i in items}
+        items += [i for i in more if i["id"] not in have]
+    for it in items:
+        if not it.get("seconds") and secs.get(it["id"]):
+            it["seconds"] = secs[it["id"]]
+    print("%-16s %3d uploads read (feed %s, pages %d), length known for %d" % (
+        ch["label"], len(items), "no answer" if fed is None else len(fed), len(pages), sum(1 for i in items if i.get("seconds"))))
+    return items, fed is not None or bool(pages)
 
 
 def sync(base, live, state, feeds, info=C.video_info, day=None):
@@ -88,14 +140,17 @@ def sync(base, live, state, feeds, info=C.video_info, day=None):
                 "" if has_full or kind != "full" else " (now the main link)"))
             continue
 
+        sab_title, synopsis = own_text(live, n, kind, sab_title, synopsis)
         ep = live["episodes"].get(str(n))
         fresh = ep is None
         if fresh:
             ep = live["episodes"][str(n)] = {"title": "", "synopsis": "", "aired": "", "cast": [], "added": day}
             top = max(top, n)
         placeholder = not ep["title"] or ep["title"] == "Episode %d" % n
-        if key == "sab" and kind == "full" and (sab_title or p["name"]):
-            ep["title"] = sab_title or p["name"]  # Sony's English title, the same wording as the rest of the guide
+        # Sony's text is trusted from day one, highlights included: it names its episode number, while the official channel
+        # often repeats one synopsis for several days
+        if key == "sab" and (kind == "full" or not C.full_links(None, live, n)) and (sab_title or synopsis or (kind == "full" and p["name"])):
+            ep["title"] = sab_title or p["name"] or ep["title"]  # Sony's English title, the same wording as the rest of the guide
             if synopsis:
                 ep["synopsis"] = synopsis
         else:
@@ -114,6 +169,8 @@ def sync(base, live, state, feeds, info=C.video_info, day=None):
         changes.append(("New episode %d added: %s (%s from %s)" if fresh else "Episode %d: %s (%s from %s) added") % (
             n, ep["title"], "full-length link" if kind == "full" else "highlights", LABEL[key]))
 
+    for n in fill_gaps(live, feeds):
+        changes.append("Episode %d: synopsis or air date completed" % n)
     for c in changes:
         C.log(state, c)
     if changes:
@@ -126,20 +183,12 @@ def main():
     dry = "--dry" in sys.argv
     base, live, state = C.load_base(), C.load_live(), C.load_state()
     feeds, failed = {}, []
-    for ch in C.CHANNELS:
-        items = C.feed(ch["id"])
-        if items is None:
-            failed.append(ch["label"])
-            items = []
-        if deep:
-            have = {i["id"] for i in items}
-            items += [i for i in C.deep_list(ch["id"], deep) if i["id"] not in have]
-        secs = C.lengths(ch["id"]) if items else {}
-        for it in items:
-            if not it.get("seconds") and it["id"] in secs:
-                it["seconds"] = secs[it["id"]]
+    with ThreadPoolExecutor(len(C.CHANNELS)) as pool:
+        got = list(pool.map(lambda ch: read_channel(ch, deep), C.CHANNELS))
+    for ch, (items, ok) in zip(C.CHANNELS, got):
         feeds[ch["key"]] = items
-        print("%-16s %3d uploads read, length known for %d" % (ch["label"], len(items), sum(1 for i in items if i.get("seconds"))))
+        if not ok:
+            failed.append(ch["label"])
     before = (len(live["links"]), len(live["episodes"]), len(state["seen"]))
     changes = sync(base, live, state, feeds)
     print("%d change(s)" % len(changes))

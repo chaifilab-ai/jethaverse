@@ -2,6 +2,27 @@
 
 All notable changes to Gokuldham Guide. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.14.0] — 2027-01-02
+
+New episodes are easy to see, and arrive without closing the app.
+
+### Added
+
+- **New episodes at the top of the Episodes page.** The newest three, newest first, with their air dates, and "Show more new episodes" for the last 30. Before, they were only at the very end of a list of 4,900 that starts at Episode 1.
+- Air dates on the cards of episodes that have one.
+
+### Fixed
+
+- **The installed app kept an old list.** It asked for new episodes only when it was started, and a phone brings the same open app back for days. It now asks again whenever it comes back to the front or online (at most every 5 minutes), and every half hour while open.
+- **Runs failed when YouTube's feeds did not answer (503), about once a day.** The updater now also reads the channels' public upload pages (`page_uploads`), so a run fails only when neither can be read.
+- **Some Sony SAB full episodes were missed** (4889 and 4891 had not been picked up). The feed lists only 15 uploads and Sony SAB posts dozens a day; the upload pages list about 100.
+- **Wrong stories on new episodes.** Some showed a cast list ("Cast: Dilip Joshi as ...") instead of the story, which also tagged characters who were not in it, and some repeated another day's story. Sony SAB's own title and story, which name the episode number, are now used from the first day, and a story another new episode already has is not used again. Episodes 4892-4909 were redone; the full episode's own text still replaces these later.
+- An episode first found without its description is completed when the feed answers again (`fill_gaps`).
+
+### Changed
+
+- The updater also runs hourly from 9:18 pm to 12:18 am India time, when the day's episode goes up.
+
 ## [3.13.1] — 2026-11-29
 
 ### Fixed

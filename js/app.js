@@ -21,7 +21,7 @@
   var KEY = { watched: "gokuldham.watched.v1", saved: "gokuldham.saved.v1", night: "gokuldham.night.v1", place: "gokuldham.place.v1", hint: "gokuldham.hint.v1", last: "gokuldham.last.v1" };
   var SONYLIV = "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/episodes/";
   var THUMB = "https://i.ytimg.com/vi/";
-  var PAGE = 40;
+  var PAGE = 40, NEWS = 3, NEWS_STEP = 9, NEWS_MAX = 30;
   var VIEWS = ["home", "list", "mine", "about"], FILTERS = ["all", "best", "unwatched", "watched", "saved"];
   // The "Best" list (data/best.js): episodes picked by hand, shown as a filter chip and a star badge. Empty list = none of it shows.
   var BEST = window.GG_BEST || {}, BEST_LABEL = String(BEST.label || "Best"), BEST_AT = {};
@@ -270,7 +270,7 @@
       niceCache.set(title, out); return out;
     }
 
-    var state = { q: "", filter: "all", mine: "saved", limit: PAGE, open: null, view: "home", night: false, armed: false };
+    var state = { q: "", filter: "all", mine: "saved", limit: PAGE, news: NEWS, open: null, view: "home", night: false, armed: false };
     var night = store(KEY.night, null);
     state.night = night == null ? window.matchMedia("(prefers-color-scheme: dark)").matches : !!night;
 
@@ -408,6 +408,7 @@
       var e = item.ep, re = cardRe(item), done = watched.has(e.n);
       var flags = (done ? "<i title=\"Watched\">" + icon("check") + "</i>" : "") + (saved.has(e.n) ? "<i class=\"s\" title=\"Saved\">" + icon("star") + "</i>" : "");
       var where = e.videoId ? (e.channel || "") + (e.hl ? " \u00b7 highlights only" : "") : "SonyLIV Premium only";
+      if (e.aired) where = dayText(e.aired) + " \u00b7 " + where;
       if (cur.r.mode === "partial" && item.lacks && item.lacks.length) where += " \u00b7 no " + item.lacks.map(labelFor).join(", ");
       if (isBest(e.n) && curFilter() !== "best") where += " \u00b7 \u2605 " + BEST_LABEL;
       var rt = R.on && R.summary(e.n);
@@ -449,7 +450,7 @@
       var r = cur.r, items = cur.items;
       if (!items.length) { res.innerHTML = emptyHTML() + footHTML(); return; }
       var shown = items.slice(0, state.limit);
-      res.innerHTML = continueHTML() + noticeHTML(r) + shown.map(function (it, i) { return cardHTML(it, animate === false ? 0 : i); }).join("") +
+      res.innerHTML = continueHTML() + newHTML() + noticeHTML(r) + shown.map(function (it, i) { return cardHTML(it, animate === false ? 0 : i); }).join("") +
         (items.length > state.limit ? '<button class="more" data-act="more">Show ' + Math.min(PAGE, items.length - state.limit) + " more</button>" : "") + footHTML();
     }
     function syncWindows() {
@@ -602,6 +603,15 @@
       var n = window.GGLists.nextUnwatched(last, function (x) { return watched.has(x); }, nums), e = n && byN.get(n);
       if (!e) return "";
       return '<p class="resume-l">Continue where you left off <span>after Episode ' + last + "</span></p>" + cardHTML({ ep: e, hits: [], lacks: [] }, 0);
+    }
+    // The newest episodes, newest first, above the list that starts at Episode 1 (or they would be 4,900 cards down).
+    function newHTML() {
+      if (isMine() || curFilter() !== "all" || state.q.trim()) return "";
+      var top = nums.slice(-NEWS_MAX).reverse(), shown = top.slice(0, state.news);
+      return '<p class="resume-l">New episodes <span>full episode about 3 weeks after TV</span></p>' +
+        shown.map(function (n) { return cardHTML({ ep: byN.get(n), hits: [], lacks: [] }, 0); }).join("") +
+        (shown.length < top.length ? '<button class="more" data-act="morenew">Show more new episodes</button>' : "") +
+        '<p class="resume-l">All episodes <span>from Episode ' + nums[0] + "</span></p>";
     }
     // a small dialog (own scrim, closes with Cancel, a tap outside, Escape or the Back button)
     var dlg = null, dlgFrom = null;
@@ -876,6 +886,7 @@
         case "clear": setQuery(""); q.focus(); break;
         case "unpick": setQuery(""); break;
         case "list": go("list"); break;
+        case "morenew": state.news += NEWS_STEP; var yn = getY(); renderResults(false); setY(yn); break;
         case "more": state.limit += PAGE; var y = getY(); renderResults(false); setY(y); savePlace(); break;
         case "surprise": surprise(); break;
         case "install": installApp(); break;
@@ -935,7 +946,10 @@
 
     // ask the website for a newer list of changes; when there is one, keep it for next time and show it now
     var liveUrl = CFG.live === undefined ? "data/live.json" : CFG.live;
-    if (liveUrl && window.fetch) {
+    var asked = 0;
+    function askLive() {
+      if (!liveUrl || !window.fetch) return;
+      asked = Date.now();
       fetch(liveUrl, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (l) {
         if (!l || typeof l !== "object" || liveVer(l) <= liveVer(liveNow)) return;
         var changed = !liveNow || l.updated !== liveNow.updated;
@@ -944,9 +958,20 @@
         S.applyLive(D0, l); load();
         q.setAttribute("aria-label", "Search all " + fmt(D0.episodes.length) + " episodes by who is in them or what happens");
         if (state.open && !byN.has(state.open)) hideSheet();
-        render({ animate: false });
-      }).catch(function () { /* offline, or opened as a file: the copy at hand stays */ });
+        var y = getY(); render({ animate: false }); setY(y);
+      }).catch(function () { asked = 0; /* offline, or opened as a file: the copy at hand stays; ask again next time */ });
     }
+    askLive();
+    // An installed app is rarely closed: the phone brings the same page back for days. So ask again whenever it comes
+    // back to the front or online (at most every 5 minutes), and every half hour while it stays open.
+    function askAgain() {
+      if (document.visibilityState !== "visible" || Date.now() - asked < 300000) return;
+      askLive();
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) navigator.serviceWorker.getRegistration().then(function (r) { return r && r.active ? r.update() : null; }).catch(function () { /* next time */ });
+    }
+    document.addEventListener("visibilitychange", askAgain);
+    window.addEventListener("pageshow", askAgain); window.addEventListener("online", askAgain);
+    setInterval(askAgain, 1800000);
     // everyone's ratings: the copy on the device shows at once; a newer one (asked for at most every 10 minutes) redraws
     if (R.on) R.load().then(function (changed) {
       if (!changed) return;

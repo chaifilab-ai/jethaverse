@@ -16,6 +16,11 @@ def main():
     bad = 0
     items = C.feed(C.CHANNELS[0]["id"])
     print("upload feed:      " + ("%d uploads read" % len(items) if items else "NOT readable"))
+    for ch in C.CHANNELS:
+        got = C.page_uploads(ch["id"])
+        print("upload pages:     %-16s %3d uploads read" % (ch["label"], len(got)))
+        if ch["key"] == "official":
+            items = items or got
     if not items:
         return 1
     vid = items[0]["id"]
